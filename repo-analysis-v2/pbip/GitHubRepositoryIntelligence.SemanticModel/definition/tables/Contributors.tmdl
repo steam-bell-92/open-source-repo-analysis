@@ -1,0 +1,193 @@
+table Contributors
+	lineageTag: 3bc9f246-7c4d-5690-840f-95deef5d4fa2
+
+	column userid
+		dataType: string
+		lineageTag: bfed7a48-69e7-5ba1-a01a-27cb111b4846
+		summarizeBy: none
+		sourceColumn: userid
+
+	column user
+		dataType: string
+		lineageTag: c58155ae-a52c-516a-80c1-61f73e71bbfd
+		summarizeBy: none
+		sourceColumn: user
+
+	column user_type
+		dataType: string
+		lineageTag: 8e9d5c6c-0589-5713-bd35-e7f1029eadb1
+		summarizeBy: none
+		sourceColumn: user_type
+
+	column IsBot
+		dataType: string
+		lineageTag: f7beaf12-3ce1-582f-a239-1c97e4cadf1f
+		summarizeBy: none
+		sourceColumn: IsBot
+
+	column FirstObservedDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 1326a640-35ad-5e46-b9bc-d45a446a68a1
+		summarizeBy: none
+		sourceColumn: FirstObservedDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column CohortWeek
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: b2a936d5-5bae-50f9-ab12-ab93ce2bfbd9
+		summarizeBy: none
+		sourceColumn: CohortWeek
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column FirstActivityType
+		dataType: string
+		lineageTag: e8439b02-8bce-573c-97ed-54c944e374b5
+		summarizeBy: none
+		sourceColumn: FirstActivityType
+
+	column LastActiveDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 8c8c4bb7-d36f-5b6d-82f5-e3ce87210060
+		summarizeBy: none
+		sourceColumn: LastActiveDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ActiveDays
+		dataType: int64
+		formatString: 0
+		lineageTag: 31f13245-5722-504c-83cd-cb0138af949b
+		summarizeBy: none
+		sourceColumn: ActiveDays
+
+	column Segment
+		dataType: string
+		lineageTag: 58c53952-5f7f-5172-ab85-4438d92b6970
+		summarizeBy: none
+		sourceColumn: Segment
+
+	column IssuesOpened
+		dataType: int64
+		formatString: 0
+		lineageTag: 87ad9d65-d93d-5a9b-858d-53ef2c3732c2
+		summarizeBy: none
+		sourceColumn: IssuesOpened
+
+	column PRsOpened
+		dataType: int64
+		formatString: 0
+		lineageTag: 38a27007-24c8-5d42-bae9-b1b2884fd343
+		summarizeBy: none
+		sourceColumn: PRsOpened
+
+	column PRsMerged
+		dataType: int64
+		formatString: 0
+		lineageTag: 72737049-e585-56ee-8fe1-e81a0fc510f3
+		summarizeBy: none
+		sourceColumn: PRsMerged
+
+	column FirstPRCreatedDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 109fa941-ac14-5f7d-b933-9fe11d62526a
+		summarizeBy: none
+		sourceColumn: FirstPRCreatedDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column FirstMergedDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 94f53fe7-a1d2-5826-8512-b7c6a12d8e47
+		summarizeBy: none
+		sourceColumn: FirstMergedDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column DaysFirstObservedToFirstMerge
+		dataType: int64
+		formatString: 0
+		lineageTag: 111f3517-dd4f-52b3-8f45-db655fad892e
+		summarizeBy: none
+		sourceColumn: DaysFirstObservedToFirstMerge
+
+	column FirstMergedPRDays
+		dataType: int64
+		formatString: 0
+		lineageTag: e346082e-2e4c-5f65-92f5-6001b0e3803b
+		summarizeBy: none
+		sourceColumn: FirstMergedPRDays
+
+	column FirstMergedPRHours
+		dataType: double
+		formatString: 0.00
+		lineageTag: b15b658b-6d90-5250-b554-d3671fd80bfd
+		summarizeBy: none
+		sourceColumn: FirstMergedPRHours
+
+	column Eligible30
+		dataType: boolean
+		lineageTag: 98481629-f39b-5185-9e99-3c4317485538
+		summarizeBy: none
+		sourceColumn: Eligible30
+
+	column Retained30
+		dataType: boolean
+		lineageTag: 1e52cbec-6fbf-5a9d-8de1-ce554d8dfe2d
+		summarizeBy: none
+		sourceColumn: Retained30
+
+	column SequenceCount
+		dataType: int64
+		formatString: 0
+		lineageTag: d8bcba38-8f91-5434-ad29-224faf361afe
+		summarizeBy: none
+		sourceColumn: SequenceCount
+
+	column LongestSeqActiveDays
+		dataType: int64
+		formatString: 0
+		lineageTag: b61abce0-0066-53f4-bdfe-73af90e79be8
+		summarizeBy: none
+		sourceColumn: LongestSeqActiveDays
+
+	column LongestSeqSpanDays
+		dataType: int64
+		formatString: 0
+		lineageTag: 726d9d8e-a930-5aa1-87f6-019290d4b564
+		summarizeBy: none
+		sourceColumn: LongestSeqSpanDays
+
+	column LongestSeqBucket
+		dataType: string
+		lineageTag: 676527e5-57bd-5195-a2e5-d97c345c77b4
+		summarizeBy: none
+		sourceColumn: LongestSeqBucket
+		sortByColumn: LongestSeqBucketSort
+
+	column LongestSeqBucketSort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b670462b-c957-59e3-aa88-503f59c236da
+		summarizeBy: none
+		sourceColumn: LongestSeqBucketSort
+
+	partition Contributors = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(Text.TrimEnd(DataFolder, "\") & "\contributors.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"userid", type text}, {"user", type text}, {"user_type", type text}, {"IsBot", type text}, {"FirstObservedDate", type date}, {"CohortWeek", type date}, {"FirstActivityType", type text}, {"LastActiveDate", type date}, {"ActiveDays", Int64.Type}, {"Segment", type text}, {"IssuesOpened", Int64.Type}, {"PRsOpened", Int64.Type}, {"PRsMerged", Int64.Type}, {"FirstPRCreatedDate", type date}, {"FirstMergedDate", type date}, {"DaysFirstObservedToFirstMerge", Int64.Type}, {"FirstMergedPRDays", Int64.Type}, {"FirstMergedPRHours", type number}, {"Eligible30", type logical}, {"Retained30", type logical}, {"SequenceCount", Int64.Type}, {"LongestSeqActiveDays", Int64.Type}, {"LongestSeqSpanDays", Int64.Type}, {"LongestSeqBucket", type text}, {"LongestSeqBucketSort", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

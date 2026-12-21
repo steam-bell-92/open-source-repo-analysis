@@ -1,0 +1,2 @@
+AsOfDate,DataSource,TimestampPrecision,HasHourPrecision,BuiltAtUtc,PipelineVersion,Repo,RetentionWindowDays,SequenceGapDays
+2026-07-15,snapshot,Day,False,2026-12-20 20:22:46,2.0.0,steam-bell-92/python-mini-project,30,3

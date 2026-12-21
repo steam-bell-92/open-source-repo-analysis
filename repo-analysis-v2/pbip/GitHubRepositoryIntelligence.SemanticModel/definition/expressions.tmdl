@@ -1,0 +1,8 @@
+/// Folder holding the model CSVs (data/model_snapshot or data/model_live). Set with scripts/set_data_folder.py or Transform data > Manage parameters.
+expression DataFolder = "C:\Users\Anuj Kulkarni\Desktop\open-source-repo-analysis\repo-analysis-v2\data\model_snapshot\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: cde29576-3b04-5b53-93fb-739999a81f09
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Text
+

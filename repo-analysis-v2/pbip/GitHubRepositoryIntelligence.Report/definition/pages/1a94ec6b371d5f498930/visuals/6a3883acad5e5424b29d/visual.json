@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "6a3883acad5e5424b29d",
+  "position": {
+    "x": 250,
+    "y": 118,
+    "z": 5000,
+    "height": 60,
+    "width": 1000,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Anyone who opened an issue or a pull request. Commit-only authors, commenters and reviewers are not in the data. Bot accounts cannot be identified at date precision.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#2B3340"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

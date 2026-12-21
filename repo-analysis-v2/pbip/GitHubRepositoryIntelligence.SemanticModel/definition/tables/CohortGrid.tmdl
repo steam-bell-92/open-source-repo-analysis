@@ -1,0 +1,51 @@
+table CohortGrid
+	lineageTag: e8f5c1c6-7d46-5be9-9884-0c332c3fb2e0
+
+	column CohortWeek
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: e44374e9-c2a4-5376-ba14-3565f8263497
+		summarizeBy: none
+		sourceColumn: CohortWeek
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column WeeksSinceCohort
+		dataType: int64
+		formatString: 0
+		lineageTag: 1bbfc58d-0d5f-51f7-8782-e63e9829145d
+		summarizeBy: none
+		sourceColumn: WeeksSinceCohort
+
+	column CohortSize
+		dataType: int64
+		formatString: 0
+		lineageTag: ce3d0534-8cc4-5a39-b907-35044ac6448a
+		summarizeBy: none
+		sourceColumn: CohortSize
+
+	column ActiveContributors
+		dataType: int64
+		formatString: 0
+		lineageTag: 98705c92-b332-5191-86d3-45f8ea4641be
+		summarizeBy: none
+		sourceColumn: ActiveContributors
+
+	column IsObserved
+		dataType: boolean
+		lineageTag: a2265f5c-4b7f-5c71-8feb-5c45e505a108
+		summarizeBy: none
+		sourceColumn: IsObserved
+
+	partition CohortGrid = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(Text.TrimEnd(DataFolder, "\") & "\cohort_grid.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"CohortWeek", type date}, {"WeeksSinceCohort", Int64.Type}, {"CohortSize", Int64.Type}, {"ActiveContributors", Int64.Type}, {"IsObserved", type logical}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

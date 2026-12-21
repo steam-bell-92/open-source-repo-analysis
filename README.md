@@ -1,126 +1,126 @@
-An interactive **Power BI dashboard** that analyzes the activity and health of an open-source GitHub repository using data from the **GitHub REST API**. The project covers the complete Business Intelligence workflow—from data extraction and transformation to data modeling, DAX calculations, visualization, and automated refresh.
+# GitHub Repository Intelligence Dashboard
 
----
+An interactive **Power BI** project for analyzing open-source contributor participation, pull request efficiency, issue resolution, backlog health and repository activity.
 
-## Project Overview
+The project combines community intelligence with repository operational intelligence. It uses a historical GitHub data snapshot and does not maintain a live GitHub connection.
 
-This dashboard provides insights into repository performance by tracking:
+## Dashboard previews
 
-- Repository activity
-- Issue management
-- Pull Request lifecycle
-- Contributor participation
-- Repository health KPIs
+Existing V1 dashboard previews are available in [docs/screenshots](repo-analysis-v2/docs/screenshots):
 
-The report is designed from the perspective of repository maintainers and project managers to monitor development efficiency and community engagement.
+- [Contributor Insights](repo-analysis-v2/docs/screenshots/Contributor%20Insights.png)
+- [Executive Dashboard](repo-analysis-v2/docs/screenshots/Executive%20Dashboard.png)
+- [Issue Analysis](repo-analysis-v2/docs/screenshots/Issue%20Analysis.png)
+- [Pull Request Analysis](repo-analysis-v2/docs/screenshots/Pull%20Request%20Analysis.png)
 
----
+## Project objectives
 
-## Features
+- **Community intelligence:** contributor acquisition, repeat participation, cohorts and 30-day retention.
+- **Repository operational intelligence:** issue resolution, pull request outcomes, processing time, open-work aging and historical backlog.
 
-- Executive KPI Dashboard
-- Issue Analytics
-- Pull Request Analytics
-- Contributor Insights
-- Interactive slicers and tooltips
-- Daily scheduled dataset refresh
-- GitHub-style contribution heatmap
+## Key features
 
----
+- Executive project overview and backlog trend.
+- First-observed and active contributor analysis.
+- Weekly contributor cohorts and 30-day retention.
+- Pull request merged/closed/open outcomes.
+- PR processing-time and first-PR merge analysis.
+- Issue state, resolution-time and assignment analysis.
+- Open-work age buckets and historical backlog.
+- Date-grain activity sequences and an all-time commit punch card.
+- Independent page slicers and PBIR phone layouts.
 
-## Key Metrics
+## Dashboard pages
 
-- Total Issues
-- Total Pull Requests
-- Total Commits
-- Total Contributors
-- Issue Closure Rate
-- Merge Rate
-- Average Issue Resolution Time
-- Average Pull Request Processing Time
+The V2 report contains seven pages:
 
----
+1. **Project pulse** — repository KPIs, activity trends, outcome breakdowns and backlog.
+2. **Contributor acquisition and retention** — first-observed contributors, weekly cohorts and retention.
+3. **Pull requests: outcomes and speed** — PR outcomes, event trends and merge-duration analysis.
+4. **Issue analysis** — issue creation, closure, resolution time and assignment.
+5. **Open work and aging** — historical open-work, open-item age and backlog.
+6. **Activity sequences** — date-grain contributor sequences and commit punch-card activity.
+7. **About this report** — definitions, assumptions, source and limitations.
 
-## Tech Stack
+## Snapshot metrics
 
-- **Power BI Desktop**
-- **Power Query**
-- **DAX**
-- **GitHub REST API**
-- **Power BI Service** (Scheduled Refresh)
+These values describe the historical snapshot as of **15 July 2026**, not current repository statistics:
 
----
+| Metric | Value |
+|---|---:|
+| Issues | 1,025 |
+| Pull requests | 667 |
+| Contributors | 260 |
+| Aggregate commits | 934 |
+| Merged PRs | 574 |
+| Closed without merge | 87 |
+| Open PRs | 6 |
+| Open issues | 44 |
 
-## Data Modeling
+## Tech stack
 
-The report follows a **Star Schema** consisting of:
+- Microsoft Power BI Desktop
+- Power Query M
+- DAX
+- PBIP/PBIR
+- TMDL
+- Python 3.10+
+- pandas, jsonschema and requests
 
-### Dimension Tables
-- DimDates
-- DimUsers
+## Repository structure
 
-### Fact Tables
-- Issues
-- Pull Requests
-
-A dedicated **Measures** table stores all DAX calculations to keep the model organized.
-
----
-
-## Dashboard Pages
-
-### Executive Dashboard
-Repository KPIs and overall project health.
-
-### Issue Analytics
-Issue trends, assignment analysis, closure rate, and resolution time.
-
-### Pull Request Analytics
-Pull request trends, merge analysis, processing time, and merge efficiency.
-
-### Contributor Insights
-Contributor activity, commit heatmap, hourly and weekday contribution analysis.
-
----
-
-## Skills Demonstrated
-
-- API Integration
-- ETL using Power Query
-- Data Cleaning & Transformation
-- Data Modeling
-- Star Schema Design
-- DAX Measures
-- Interactive Dashboard Design
-- Data Visualization
-- Scheduled Cloud Refresh
-- Business KPI Development
-
----
-
-## Repository Structure
-
-```
-├── GitHub Repository Analytics.pbix
-├── README.md
-├── LICENSE
-└── Screenshots/
+```text
+repo-analysis-v2/
+├── pbip/
+│   ├── GitHubRepositoryIntelligence.pbip
+│   ├── GitHubRepositoryIntelligence.Report/
+│   └── GitHubRepositoryIntelligence.SemanticModel/
+├── data/
+├── scripts/
+├── tests/
+├── reference/
+├── docs/
+├── v1_original/
+├── requirements.txt
+└── README.md
 ```
 
----
+V1 is preserved as a historical PBIX in `repo-analysis-v2/v1_original/`. The V2 PBIP is the clear report entry point.
 
-## Future Improvements
+## Getting started
 
-- Support multiple GitHub repositories
-- Repository comparison dashboard
-- Label and milestone analytics
-- Release and deployment tracking
-- Advanced contributor productivity metrics
+From the repository root in Windows PowerShell:
 
----
+```powershell
+Set-Location "repo-analysis-v2"
+py -3 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\scripts\run_checks.ps1
+python scripts/set_data_folder.py
+```
+
+Open [repo-analysis-v2/pbip/GitHubRepositoryIntelligence.pbip](repo-analysis-v2/pbip/GitHubRepositoryIntelligence.pbip) in Power BI Desktop, choose **Refresh**, then run [repo-analysis-v2/reference/validation_queries.dax](repo-analysis-v2/reference/validation_queries.dax) in DAX Query View. Compare the results with [repo-analysis-v2/docs/EXPECTED_VALUES.md](repo-analysis-v2/docs/EXPECTED_VALUES.md).
+
+For optional live timestamp extraction, follow [repo-analysis-v2/docs/TIMESTAMP_RECOVERY.md](repo-analysis-v2/docs/TIMESTAMP_RECOVERY.md). It requires a local GitHub token and does not require credentials for the historical snapshot.
+
+## Validation
+
+The repository has:
+
+- 41/41 pipeline vs. V1 snapshot checks passing.
+- 9/9 synthetic live timestamp-path checks passing.
+- 98 visuals across seven pages with static model-reference and layout checks passing.
+- Independent expected values generated from the snapshot CSVs.
+- DAX semantics, Desktop refresh and visual interaction requiring manual Power BI Desktop verification.
+
+Static report validation does not claim exact execution or rendering in Power BI Desktop. See [repo-analysis-v2/docs/TESTING.md](repo-analysis-v2/docs/TESTING.md).
+
+## Methodology and limitations
+
+Core methodology and assumptions are documented in [repo-analysis-v2/docs/ARCHITECTURE.md](repo-analysis-v2/docs/ARCHITECTURE.md), [repo-analysis-v2/docs/MEASURES.md](repo-analysis-v2/docs/MEASURES.md) and [repo-analysis-v2/docs/V1_TO_V2_CHANGES.md](repo-analysis-v2/docs/V1_TO_V2_CHANGES.md).
+
+Important limitations include date-only timestamps, first-observed rather than first-ever contributor status, missing review/commenter data, no reopen history and date-grain activity sequence approximation. Full details are in [repo-analysis-v2/docs/LIMITATIONS.md](repo-analysis-v2/docs/LIMITATIONS.md).
 
 ## Author
 
-**Anuj C. Kulkarni** as **steam-bell-92**
-
-Built as a portfolio project to demonstrate end-to-end Business Intelligence and Power BI development.
+**Anuj C. Kulkarni** (@steam-bell-92)

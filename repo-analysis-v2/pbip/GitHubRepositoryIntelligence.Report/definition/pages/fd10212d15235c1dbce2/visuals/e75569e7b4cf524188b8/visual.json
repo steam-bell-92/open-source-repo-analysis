@@ -1,0 +1,162 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "e75569e7b4cf524188b8",
+  "position": {
+    "x": 736,
+    "y": 450,
+    "z": 13000,
+    "height": 224,
+    "width": 520,
+    "tabOrder": 13000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contributors"
+                    }
+                  },
+                  "Property": "user"
+                }
+              },
+              "queryRef": "Contributors.user",
+              "nativeQueryRef": "user"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contributors"
+                    }
+                  },
+                  "Property": "FirstObservedDate"
+                }
+              },
+              "queryRef": "Contributors.FirstObservedDate",
+              "nativeQueryRef": "FirstObservedDate"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contributors"
+                    }
+                  },
+                  "Property": "ActiveDays"
+                }
+              },
+              "queryRef": "Contributors.ActiveDays",
+              "nativeQueryRef": "ActiveDays"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contributors"
+                    }
+                  },
+                  "Property": "IssuesOpened"
+                }
+              },
+              "queryRef": "Contributors.IssuesOpened",
+              "nativeQueryRef": "IssuesOpened"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contributors"
+                    }
+                  },
+                  "Property": "PRsOpened"
+                }
+              },
+              "queryRef": "Contributors.PRsOpened",
+              "nativeQueryRef": "PRsOpened"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Contributors"
+                    }
+                  },
+                  "Property": "PRsMerged"
+                }
+              },
+              "queryRef": "Contributors.PRsMerged",
+              "nativeQueryRef": "PRsMerged"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Contributors"
+                  }
+                },
+                "Property": "ActiveDays"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Most active contributors'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

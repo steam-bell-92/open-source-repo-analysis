@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "677d1b144beb5468a1b1",
+  "position": {
+    "x": 250,
+    "y": 468,
+    "z": 15000,
+    "height": 60,
+    "width": 1000,
+    "tabOrder": 15000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "At date precision, durations are differences of calendar dates, so hours are unavailable and same-day events are 0 days. Hour-level measures stay blank until real timestamps are loaded (scripts/extract_github.py).",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#2B3340"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

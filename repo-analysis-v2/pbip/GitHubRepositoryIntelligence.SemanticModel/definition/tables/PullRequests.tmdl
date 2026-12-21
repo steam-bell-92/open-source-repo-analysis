@@ -1,0 +1,195 @@
+table PullRequests
+	lineageTag: 8d414623-af27-59da-a29d-c973d0aec7b9
+
+	column number
+		dataType: int64
+		formatString: 0
+		lineageTag: 80fabeaf-6c33-59e7-972a-4e56329e93df
+		summarizeBy: none
+		sourceColumn: number
+
+	column title
+		dataType: string
+		lineageTag: 43376f3e-6685-54a8-b999-e8f0d31acdf4
+		summarizeBy: none
+		sourceColumn: title
+
+	column user
+		dataType: string
+		lineageTag: 6694db6c-0e50-5bff-b521-e489ac13cb13
+		summarizeBy: none
+		sourceColumn: user
+
+	column userid
+		dataType: string
+		lineageTag: 2e0fc99f-db9b-57ef-b84a-fa1b19d533b2
+		summarizeBy: none
+		sourceColumn: userid
+
+	column user_type
+		dataType: string
+		lineageTag: 887368d9-c314-5fb8-a134-378c6acb74bf
+		summarizeBy: none
+		sourceColumn: user_type
+
+	column state
+		dataType: string
+		lineageTag: a93425c4-c42e-5d4f-8fe9-a9104c811993
+		summarizeBy: none
+		sourceColumn: state
+
+	column Outcome
+		dataType: string
+		lineageTag: c6d304c4-587a-529b-988c-90ed16e56780
+		summarizeBy: none
+		sourceColumn: Outcome
+
+	column is_merged
+		dataType: boolean
+		lineageTag: 6b187d13-c1af-506f-a11c-cae3d757d7da
+		summarizeBy: none
+		sourceColumn: is_merged
+
+	column is_open
+		dataType: boolean
+		lineageTag: f195d312-bd6c-59cd-82bb-562df24dd9ee
+		summarizeBy: none
+		sourceColumn: is_open
+
+	column has_assignee
+		dataType: boolean
+		lineageTag: 7d68434e-1cfe-5780-bddf-c60cbb48038b
+		summarizeBy: none
+		sourceColumn: has_assignee
+
+	column IsAuthorsFirstPR
+		dataType: boolean
+		lineageTag: 249d53ba-8dc7-5672-be2c-a6a1b1fafdb6
+		summarizeBy: none
+		sourceColumn: IsAuthorsFirstPR
+
+	column created_at
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn:ss
+		lineageTag: e8c13cc1-a1f6-5b4f-9b5e-d0fe301f63cc
+		summarizeBy: none
+		sourceColumn: created_at
+
+	column updated_at
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn:ss
+		lineageTag: f73157a3-c145-5a7c-a64a-2145dfb1e6b8
+		summarizeBy: none
+		sourceColumn: updated_at
+
+	column closed_at
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn:ss
+		lineageTag: b130f61c-e090-5351-bf25-9684fe2bd94a
+		summarizeBy: none
+		sourceColumn: closed_at
+
+	column merged_at
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn:ss
+		lineageTag: 1213f0c6-3bf1-5d51-b01a-e781f6a83a0f
+		summarizeBy: none
+		sourceColumn: merged_at
+
+	column CreatedDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 85570468-b236-5cdd-9e2e-84a2bb8512fa
+		summarizeBy: none
+		sourceColumn: CreatedDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column UpdatedDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 2ee5a01b-bcad-5155-a3ec-8b27680a6605
+		summarizeBy: none
+		sourceColumn: UpdatedDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ClosedDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: bb287fac-2f35-546d-b5b0-73c3b42b3472
+		summarizeBy: none
+		sourceColumn: ClosedDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column MergedDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 69e1d191-1fd1-5ec9-946c-6602e45812fb
+		summarizeBy: none
+		sourceColumn: MergedDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column TimestampPrecision
+		dataType: string
+		lineageTag: 3e03038a-13a3-514a-8cd3-2c7ad0871ce7
+		summarizeBy: none
+		sourceColumn: TimestampPrecision
+
+	column DaysToMerge
+		dataType: int64
+		formatString: 0
+		lineageTag: c9fab8a8-3393-5c36-811d-b83340c67017
+		summarizeBy: none
+		sourceColumn: DaysToMerge
+
+	column HoursToMerge
+		dataType: double
+		formatString: 0.00
+		lineageTag: 62aabc0d-4a90-57c3-90cf-2ab348c76d0b
+		summarizeBy: none
+		sourceColumn: HoursToMerge
+
+	column DaysToClose
+		dataType: int64
+		formatString: 0
+		lineageTag: d05074c4-567b-5c22-a6b0-0847c3e6056d
+		summarizeBy: none
+		sourceColumn: DaysToClose
+
+	column AgeDaysAtAsOf
+		dataType: int64
+		formatString: 0
+		lineageTag: eedf5ede-9ac5-5ffe-b028-c6185d8e8622
+		summarizeBy: none
+		sourceColumn: AgeDaysAtAsOf
+
+	column AgeBucket
+		dataType: string
+		lineageTag: f48c8803-efb7-54c9-bb7f-378163781da7
+		summarizeBy: none
+		sourceColumn: AgeBucket
+		sortByColumn: AgeBucketSort
+
+	column AgeBucketSort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 10d1de11-5c35-5c77-8b2e-83f7497f5314
+		summarizeBy: none
+		sourceColumn: AgeBucketSort
+
+	partition PullRequests = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(Text.TrimEnd(DataFolder, "\") & "\pull_requests.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"number", Int64.Type}, {"title", type text}, {"user", type text}, {"userid", type text}, {"user_type", type text}, {"state", type text}, {"Outcome", type text}, {"is_merged", type logical}, {"is_open", type logical}, {"has_assignee", type logical}, {"IsAuthorsFirstPR", type logical}, {"created_at", type datetime}, {"updated_at", type datetime}, {"closed_at", type datetime}, {"merged_at", type datetime}, {"CreatedDate", type date}, {"UpdatedDate", type date}, {"ClosedDate", type date}, {"MergedDate", type date}, {"TimestampPrecision", type text}, {"DaysToMerge", Int64.Type}, {"HoursToMerge", type number}, {"DaysToClose", Int64.Type}, {"AgeDaysAtAsOf", Int64.Type}, {"AgeBucket", type text}, {"AgeBucketSort", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

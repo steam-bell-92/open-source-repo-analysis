@@ -1,0 +1,20 @@
+// Period slice: 11-17 May 2026
+EVALUATE
+CALCULATETABLE(
+  ROW(
+    "Total Issues", [Total Issues],
+    "Total PRs", [Total PRs],
+    "Issues Closed in Period", [Issues Closed in Period],
+    "PRs Merged in Period", [PRs Merged in Period],
+    "PRs Closed Without Merge in Period", [PRs Closed Without Merge in Period],
+    "Active Contributors", [Active Contributors],
+    "New Contributors", [New Contributors],
+    "Open Issues at Period End", [Open Issues at Period End],
+    "Open PRs at Period End", [Open PRs at Period End],
+    "Contributors Observed to Date", [Contributors Observed to Date],
+    "Work Items Opened", [Work Items Opened],
+    "Work Items Closed", [Work Items Closed],
+    "Open Work at Period End", [Open Work at Period End]
+  ),
+  DimDate[Date] >= DATE(2026,5,11), DimDate[Date] <= DATE(2026,5,17)
+)

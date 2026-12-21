@@ -1,0 +1,261 @@
+userid,user,user_type,IsBot,FirstObservedDate,CohortWeek,FirstActivityType,LastActiveDate,ActiveDays,Segment,IssuesOpened,PRsOpened,PRsMerged,FirstPRCreatedDate,FirstMergedDate,DaysFirstObservedToFirstMerge,FirstMergedPRDays,FirstMergedPRHours,Eligible30,Retained30,SequenceCount,LongestSeqActiveDays,LongestSeqSpanDays,LongestSeqBucket,LongestSeqBucketSort
+112573805,OmBapodra,,Unknown,2026-06-29,2026-06-29,Issue opened,2026-06-29,1,One-time (1 active day),1,0,0,,,,,,False,False,1,1,1,1 day,1
+116181840,Yogesh23-03,,Unknown,2026-05-16,2026-05-11,Issue opened,2026-05-16,1,One-time (1 active day),2,0,0,,,,,,True,False,1,1,1,1 day,1
+118429007,Indrayani11-15,,Unknown,2026-05-12,2026-05-11,Issue opened,2026-07-02,8,Repeat (2+ active days),7,5,5,2026-05-15,2026-05-15,3,0,,True,True,4,4,5,3-4 days,3
+121943820,devxnshsharma,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-05-15,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+123351862,Quantum3600,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-05-16,2,Repeat (2+ active days),3,1,1,2026-05-16,2026-05-16,1,0,,True,True,1,2,2,2 days,2
+125952789,karan635,,Unknown,2026-06-20,2026-06-15,PR opened,2026-06-20,1,One-time (1 active day),0,1,0,,,,,,False,False,1,1,1,1 day,1
+127197109,Reena1912,,Unknown,2026-06-15,2026-06-15,Issue and PR (same day),2026-06-15,1,One-time (1 active day),1,1,0,,,,,,True,False,1,1,1,1 day,1
+128479227,Ridima28,,Unknown,2026-05-27,2026-05-25,Issue opened,2026-06-01,2,Repeat (2+ active days),1,1,1,2026-06-01,2026-06-01,5,0,,True,True,2,1,1,1 day,1
+132435093,rishit537,,Unknown,2026-05-16,2026-05-11,Issue opened,2026-05-17,2,Repeat (2+ active days),1,1,1,2026-05-17,2026-05-17,1,0,,True,True,1,2,2,2 days,2
+133978775,vedansht2211,,Unknown,2026-05-16,2026-05-11,Issue opened,2026-06-11,10,Repeat (2+ active days),10,3,3,2026-05-18,2026-05-18,2,0,,True,True,3,8,13,5-9 days,4
+135977948,vivekCS007,,Unknown,2026-05-16,2026-05-11,Issue opened,2026-05-17,2,Repeat (2+ active days),2,1,1,2026-05-17,2026-05-17,1,0,,True,True,1,2,2,2 days,2
+139001524,ManasCodez,,Unknown,2026-05-25,2026-05-25,Issue opened,2026-05-25,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+140911122,vipul674,,Unknown,2026-06-21,2026-06-15,Issue opened,2026-07-01,5,Repeat (2+ active days),7,5,4,2026-06-24,2026-06-24,3,0,,False,False,2,4,5,3-4 days,3
+142037823,rishabhahuja12,,Unknown,2026-06-18,2026-06-15,Issue opened,2026-06-20,2,Repeat (2+ active days),1,2,1,2026-06-20,2026-06-20,2,0,,False,False,1,2,3,2 days,2
+143148503,dhruvpatel16120,,Unknown,2026-05-23,2026-05-18,Issue opened,2026-05-26,3,Repeat (2+ active days),4,3,3,2026-05-25,2026-05-25,2,0,,True,True,1,3,4,3-4 days,3
+143160283,alexandra272003,,Unknown,2026-05-11,2026-05-11,PR opened,2026-05-11,1,One-time (1 active day),0,1,0,,,,,,True,False,1,1,1,1 day,1
+143530892,Shashank-8p,,Unknown,2026-05-22,2026-05-18,Issue opened,2026-06-14,13,Repeat (2+ active days),26,15,15,2026-05-23,2026-05-23,1,0,,True,True,3,11,14,10+ days,5
+143865437,n1o5,,Unknown,2026-05-17,2026-05-11,Issue opened,2026-06-09,4,Repeat (2+ active days),2,2,2,2026-05-18,2026-05-18,1,0,,True,True,2,2,2,2 days,2
+146361738,Krasper707,,Unknown,2026-05-27,2026-05-25,Issue opened,2026-06-10,3,Repeat (2+ active days),2,2,2,2026-05-30,2026-05-30,3,0,,True,True,2,2,4,2 days,2
+146416686,rashiaggarwal06,,Unknown,2026-05-18,2026-05-18,Issue opened,2026-05-20,3,Repeat (2+ active days),3,2,2,2026-05-19,2026-05-20,2,1,,True,True,1,3,3,3-4 days,3
+146421746,omnipotentchaos,,Unknown,2026-06-19,2026-06-15,Issue opened,2026-06-23,2,Repeat (2+ active days),1,1,1,2026-06-23,2026-06-23,4,0,,False,False,2,1,1,1 day,1
+146482352,vedikabajaj05,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-05-26,5,Repeat (2+ active days),5,4,4,2026-05-16,2026-05-16,1,0,,True,True,2,4,4,3-4 days,3
+148390371,bhavishyaverma450,,Unknown,2026-07-04,2026-06-29,Issue opened,2026-07-04,1,One-time (1 active day),1,0,0,,,,,,False,False,1,1,1,1 day,1
+149197735,KHUSHID3,,Unknown,2026-05-18,2026-05-18,Issue opened,2026-05-18,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+150040105,ArshiBansal,,Unknown,2026-05-16,2026-05-11,Issue opened,2026-05-28,4,Repeat (2+ active days),5,2,2,2026-05-18,2026-05-18,2,0,,True,True,2,2,3,2 days,2
+151539657,01mayankk,,Unknown,2026-05-15,2026-05-11,Issue and PR (same day),2026-05-15,1,One-time (1 active day),1,1,1,2026-05-15,2026-05-16,1,1,,True,False,1,1,1,1 day,1
+152783091,RajveerSingh-24,,Unknown,2026-06-12,2026-06-08,Issue opened,2026-06-12,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+155241278,Prachi0942,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-05-28,2,Repeat (2+ active days),1,1,1,2026-05-28,2026-05-28,13,0,,True,True,2,1,1,1 day,1
+157238544,akshattiwarii,,Unknown,2026-05-25,2026-05-25,Issue opened,2026-05-25,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+157241828,SANDHIYAPRIYADHARSHINI,,Unknown,2026-05-12,2026-05-11,Issue and PR (same day),2026-05-12,1,One-time (1 active day),1,1,1,2026-05-12,2026-05-12,0,0,,True,False,1,1,1,1 day,1
+157481915,muskan-yadav18,,Unknown,2026-06-22,2026-06-22,Issue opened,2026-06-22,1,One-time (1 active day),1,0,0,,,,,,False,False,1,1,1,1 day,1
+159161616,Akhileswar6,,Unknown,2026-06-05,2026-06-01,Issue opened,2026-06-09,2,Repeat (2+ active days),3,1,1,2026-06-09,2026-06-09,4,0,,True,True,2,1,1,1 day,1
+159683157,SujalMahapatra,,Unknown,2026-06-16,2026-06-15,Issue opened,2026-06-16,1,One-time (1 active day),1,0,0,,,,,,False,False,1,1,1,1 day,1
+161278126,Mounika-39,,Unknown,2026-05-12,2026-05-11,Issue opened,2026-05-16,3,Repeat (2+ active days),2,2,2,2026-05-13,2026-05-13,1,0,,True,True,1,3,5,3-4 days,3
+163740466,Padmajakachare1911,,Unknown,2026-05-31,2026-05-25,Issue opened,2026-05-31,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+167362756,anshul23102,,Unknown,2026-06-09,2026-06-08,Issue opened,2026-06-17,3,Repeat (2+ active days),21,4,2,2026-06-12,2026-06-12,3,0,,True,True,2,2,4,2 days,2
+169033814,KartikHariramani,,Unknown,2026-06-05,2026-06-01,Issue and PR (same day),2026-06-05,1,One-time (1 active day),1,1,0,,,,,,True,False,1,1,1,1 day,1
+169608391,adarsh-patnaik,,Unknown,2026-05-16,2026-05-11,Issue and PR (same day),2026-05-16,1,One-time (1 active day),1,1,0,,,,,,True,False,1,1,1,1 day,1
+169705535,mrdeyroy,,Unknown,2026-05-25,2026-05-25,Issue opened,2026-05-27,2,Repeat (2+ active days),3,3,3,2026-05-27,2026-05-27,2,0,,True,True,1,2,3,2 days,2
+169806039,Mudita-Singh,,Unknown,2026-05-21,2026-05-18,Issue opened,2026-05-23,3,Repeat (2+ active days),6,4,4,2026-05-22,2026-05-22,1,0,,True,True,1,3,3,3-4 days,3
+170511076,Siddh2024,,Unknown,2026-05-22,2026-05-18,Issue and PR (same day),2026-07-11,13,Repeat (2+ active days),21,11,11,2026-05-22,2026-05-22,0,0,,True,True,3,9,14,5-9 days,4
+170925990,knoxiboy,,Unknown,2026-06-03,2026-06-01,Issue opened,2026-07-12,4,Repeat (2+ active days),16,4,4,2026-06-11,2026-06-11,8,0,,True,True,4,1,1,1 day,1
+172529110,Reaper-ai,,Unknown,2026-05-26,2026-05-25,Issue opened,2026-05-31,2,Repeat (2+ active days),1,1,1,2026-05-31,2026-05-31,5,0,,True,True,2,1,1,1 day,1
+172585143,Hemlatakhandelwal15,,Unknown,2026-05-16,2026-05-11,Issue opened,2026-05-20,2,Repeat (2+ active days),2,0,0,,,,,,True,True,2,1,1,1 day,1
+173993132,prasad-0007,,Unknown,2026-05-16,2026-05-11,Issue opened,2026-05-22,4,Repeat (2+ active days),4,3,3,2026-05-17,2026-05-17,1,0,,True,True,2,3,3,3-4 days,3
+174017173,sarv-tech,,Unknown,2026-07-10,2026-07-06,Issue and PR (same day),2026-07-10,1,One-time (1 active day),1,1,1,2026-07-10,2026-07-11,1,1,,False,False,1,1,1,1 day,1
+174181662,sakshicoded111,,Unknown,2026-05-19,2026-05-18,PR opened,2026-05-19,1,One-time (1 active day),0,1,1,2026-05-19,2026-05-19,0,0,,True,False,1,1,1,1 day,1
+174730796,varshini-nandula,,Unknown,2026-05-21,2026-05-18,Issue opened,2026-05-21,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+174763250,ssanjanasharma,,Unknown,2026-06-03,2026-06-01,PR opened,2026-06-03,1,One-time (1 active day),0,1,0,,,,,,True,False,1,1,1,1 day,1
+175098224,NehaP1706,,Unknown,2026-05-25,2026-05-25,Issue opened,2026-05-28,3,Repeat (2+ active days),2,1,1,2026-05-27,2026-05-27,2,0,,True,True,1,3,4,3-4 days,3
+176057930,shreyarani01,,Unknown,2026-05-16,2026-05-11,PR opened,2026-05-16,1,One-time (1 active day),0,1,0,,,,,,True,False,1,1,1,1 day,1
+176170801,KhushiVadadoriya,,Unknown,2026-05-14,2026-05-11,Issue opened,2026-05-15,2,Repeat (2+ active days),1,1,1,2026-05-15,2026-05-15,1,0,,True,True,1,2,2,2 days,2
+176793133,kumudasrip,,Unknown,2026-05-13,2026-05-11,Issue opened,2026-07-10,11,Repeat (2+ active days),11,10,10,2026-05-15,2026-05-15,2,0,,True,True,8,2,3,2 days,2
+177342164,codewithsk03,,Unknown,2026-06-28,2026-06-22,Issue opened,2026-06-28,1,One-time (1 active day),1,0,0,,,,,,False,False,1,1,1,1 day,1
+177478531,VishnuVardhanCodes,,Unknown,2026-06-03,2026-06-01,Issue opened,2026-06-03,1,One-time (1 active day),6,0,0,,,,,,True,False,1,1,1,1 day,1
+177668898,Srushti-Thombre,,Unknown,2026-06-28,2026-06-22,Issue opened,2026-07-01,2,Repeat (2+ active days),1,1,1,2026-07-01,2026-07-01,3,0,,False,False,1,2,4,2 days,2
+177980054,itsdakshjain,,Unknown,2026-05-15,2026-05-11,Issue and PR (same day),2026-05-15,1,One-time (1 active day),1,1,1,2026-05-15,2026-05-15,0,0,,True,False,1,1,1,1 day,1
+178062671,akshaya209,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-06-08,2,Repeat (2+ active days),2,1,1,2026-06-08,2026-06-10,26,2,,True,True,2,1,1,1 day,1
+178065271,CopperFlame14,,Unknown,2026-05-23,2026-05-18,Issue opened,2026-05-23,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+178076523,advikdivekar,,Unknown,2026-05-16,2026-05-11,PR opened,2026-05-16,1,One-time (1 active day),0,1,1,2026-05-16,2026-05-16,0,0,,True,False,1,1,1,1 day,1
+178706624,Sanjhivvarshan-b-s,,Unknown,2026-05-12,2026-05-11,Issue opened,2026-05-24,5,Repeat (2+ active days),2,3,2,2026-05-15,2026-05-15,3,0,,True,True,2,3,6,3-4 days,3
+179694969,Tomeshwari-02,,Unknown,2026-07-02,2026-06-29,Issue and PR (same day),2026-07-04,3,Repeat (2+ active days),20,20,20,2026-07-02,2026-07-03,1,1,,False,False,1,3,3,3-4 days,3
+180101202,Alvi24-hub,,Unknown,2026-05-21,2026-05-18,Issue opened,2026-07-14,37,Repeat (2+ active days),54,36,34,2026-05-23,2026-05-23,2,0,,True,True,2,26,36,10+ days,5
+180384382,jishnu3010,,Unknown,2026-05-31,2026-05-25,Issue opened,2026-05-31,1,One-time (1 active day),2,0,0,,,,,,True,False,1,1,1,1 day,1
+180698041,Mayank251125,,Unknown,2026-05-12,2026-05-11,Issue opened,2026-05-16,2,Repeat (2+ active days),1,1,1,2026-05-16,2026-05-16,4,0,,True,True,2,1,1,1 day,1
+180951687,saksham-stack,,Unknown,2026-06-01,2026-06-01,Issue opened,2026-06-08,2,Repeat (2+ active days),2,0,0,,,,,,True,True,2,1,1,1 day,1
+181183976,abdullahxyz85,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-05-17,3,Repeat (2+ active days),2,1,1,2026-05-16,2026-05-16,1,0,,True,True,1,3,3,3-4 days,3
+181257800,RaghuveerSingh05,,Unknown,2026-05-23,2026-05-18,Issue opened,2026-05-28,2,Repeat (2+ active days),2,1,1,2026-05-28,2026-05-28,5,0,,True,True,2,1,1,1 day,1
+181442817,Vaishnavisatle2105,,Unknown,2026-05-25,2026-05-25,Issue opened,2026-05-31,2,Repeat (2+ active days),2,1,1,2026-05-31,2026-05-31,6,0,,True,True,2,1,1,1 day,1
+181634524,Grihika,,Unknown,2026-05-15,2026-05-11,Issue and PR (same day),2026-06-17,6,Repeat (2+ active days),5,4,4,2026-05-15,2026-05-16,1,1,,True,True,3,4,6,3-4 days,3
+181692308,ayyushrk,,Unknown,2026-06-01,2026-06-01,Issue opened,2026-06-01,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+181929259,Sparshjoshi-iit,,Unknown,2026-05-16,2026-05-11,Issue and PR (same day),2026-05-18,3,Repeat (2+ active days),9,7,7,2026-05-16,2026-05-16,0,0,,True,True,1,3,3,3-4 days,3
+183011734,Anushkachand,,Unknown,2026-05-14,2026-05-11,Issue opened,2026-05-14,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+183181962,Hardikdhoot121,,Unknown,2026-06-22,2026-06-22,Issue opened,2026-06-27,3,Repeat (2+ active days),3,2,2,2026-06-23,2026-06-23,1,0,,False,False,2,2,2,2 days,2
+183514000,Lakshayg136,,Unknown,2026-07-15,2026-07-13,PR opened,2026-07-15,1,One-time (1 active day),0,1,0,,,,,,False,False,1,1,1,1 day,1
+183903366,24CS059Aemi,,Unknown,2026-06-19,2026-06-15,Issue opened,2026-06-19,1,One-time (1 active day),1,0,0,,,,,,False,False,1,1,1,1 day,1
+183923958,TechSuvo108,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-05-15,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+183984096,Arpitawork24,,Unknown,2026-05-15,2026-05-11,Issue and PR (same day),2026-05-15,1,One-time (1 active day),3,2,2,2026-05-15,2026-05-15,0,0,,True,False,1,1,1,1 day,1
+184139407,Aayuiiitmg,,Unknown,2026-05-11,2026-05-11,Issue opened,2026-05-15,2,Repeat (2+ active days),2,1,1,2026-05-15,2026-05-15,4,0,,True,True,2,1,1,1 day,1
+185224196,Shreya-nipunge,,Unknown,2026-07-03,2026-06-29,Issue opened,2026-07-08,2,Repeat (2+ active days),3,2,2,2026-07-08,2026-07-08,5,0,,False,False,2,1,1,1 day,1
+185389711,Dhritiman2510,,Unknown,2026-05-16,2026-05-11,Issue opened,2026-05-16,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+185596532,Ranjanmaiti6,,Unknown,2026-05-16,2026-05-11,Issue and PR (same day),2026-05-16,1,One-time (1 active day),1,1,1,2026-05-16,2026-05-16,0,0,,True,False,1,1,1,1 day,1
+186049033,RAVI-RAJPUT-UMATH,,Unknown,2026-06-15,2026-06-15,PR opened,2026-06-15,1,One-time (1 active day),0,1,0,,,,,,True,False,1,1,1,1 day,1
+186332684,Papia-tech,,Unknown,2026-05-17,2026-05-11,Issue and PR (same day),2026-06-03,5,Repeat (2+ active days),6,3,3,2026-05-17,2026-05-17,0,0,,True,True,2,4,7,3-4 days,3
+186922750,jatingow,,Unknown,2026-06-21,2026-06-15,Issue opened,2026-07-04,5,Repeat (2+ active days),3,2,2,2026-06-25,2026-06-25,4,0,,False,False,3,3,3,3-4 days,3
+187369480,Avneesh95,,Unknown,2026-05-15,2026-05-11,PR opened,2026-05-15,1,One-time (1 active day),0,1,1,2026-05-15,2026-05-17,2,2,,True,False,1,1,1,1 day,1
+187412883,vedika76,,Unknown,2026-05-16,2026-05-11,Issue opened,2026-05-17,2,Repeat (2+ active days),1,1,1,2026-05-17,2026-05-17,1,0,,True,True,1,2,2,2 days,2
+187504935,ParidhiMis,,Unknown,2026-06-30,2026-06-29,PR opened,2026-06-30,1,One-time (1 active day),0,2,2,2026-06-30,2026-07-01,1,1,,False,False,1,1,1,1 day,1
+187688461,ssuyashhhh,,Unknown,2026-05-14,2026-05-11,Issue and PR (same day),2026-05-30,4,Repeat (2+ active days),3,3,3,2026-05-14,2026-05-14,0,0,,True,True,3,2,3,2 days,2
+188855044,MadhuriChowdary73,,Unknown,2026-05-27,2026-05-25,Issue opened,2026-06-17,3,Repeat (2+ active days),2,1,1,2026-06-17,2026-06-18,22,1,,True,True,2,2,2,2 days,2
+189254383,codewithharshit17,,Unknown,2026-06-24,2026-06-22,Issue opened,2026-07-11,2,Repeat (2+ active days),1,1,0,,,,,,False,False,2,1,1,1 day,1
+189380043,pranavshankar1221,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-05-15,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+189461188,nyxsky404,,Unknown,2026-05-30,2026-05-25,Issue opened,2026-06-15,5,Repeat (2+ active days),7,4,4,2026-06-09,2026-06-10,11,1,,True,True,3,3,3,3-4 days,3
+189546689,siri-004,,Unknown,2026-05-19,2026-05-18,Issue and PR (same day),2026-05-26,7,Repeat (2+ active days),21,13,12,2026-05-19,2026-05-19,0,0,,True,True,1,7,8,5-9 days,4
+191233737,AQUA1310,,Unknown,2026-05-28,2026-05-25,Issue opened,2026-05-29,2,Repeat (2+ active days),1,1,1,2026-05-29,2026-05-30,2,1,,True,True,1,2,2,2 days,2
+191250463,Nazeem0,,Unknown,2026-05-19,2026-05-18,Issue opened,2026-05-19,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+191836134,IshitaPrajapati08,,Unknown,2026-07-01,2026-06-29,Issue opened,2026-07-14,4,Repeat (2+ active days),3,2,1,2026-07-10,2026-07-11,10,1,,False,False,2,3,5,3-4 days,3
+192206315,KunwarSidhu47,,Unknown,2026-06-17,2026-06-15,Issue and PR (same day),2026-07-09,11,Repeat (2+ active days),7,6,6,2026-06-17,2026-06-18,1,1,,False,False,2,10,16,10+ days,5
+192570247,Bhavikapatel06,,Unknown,2026-05-20,2026-05-18,Issue and PR (same day),2026-05-30,4,Repeat (2+ active days),6,3,3,2026-05-20,2026-05-20,0,0,,True,True,2,3,6,3-4 days,3
+192874339,steam-bell-92,,Unknown,2026-05-10,2026-05-04,Issue opened,2026-07-08,9,Repeat (2+ active days),16,0,0,,,,,,True,True,5,4,5,3-4 days,3
+193269534,jbkun069,,Unknown,2026-05-25,2026-05-25,Issue opened,2026-05-26,2,Repeat (2+ active days),2,1,1,2026-05-26,2026-05-26,1,0,,True,True,1,2,2,2 days,2
+193317664,saidai-bhuvanesh,,Unknown,2026-06-18,2026-06-15,Issue opened,2026-06-18,1,One-time (1 active day),20,0,0,,,,,,False,False,1,1,1,1 day,1
+194409754,Rahulvadher007,,Unknown,2026-05-17,2026-05-11,Issue opened,2026-05-17,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+195304421,Nicks-19,,Unknown,2026-06-18,2026-06-15,Issue opened,2026-07-05,2,Repeat (2+ active days),2,1,1,2026-07-05,2026-07-08,20,3,,False,False,2,1,1,1 day,1
+195325527,HARSHP-16,,Unknown,2026-05-16,2026-05-11,Issue and PR (same day),2026-05-20,3,Repeat (2+ active days),3,3,2,2026-05-16,2026-05-16,0,0,,True,True,1,3,5,3-4 days,3
+195784900,Kartikeyji17,,Unknown,2026-05-14,2026-05-11,Issue opened,2026-05-15,2,Repeat (2+ active days),2,1,1,2026-05-15,2026-05-15,1,0,,True,True,1,2,2,2 days,2
+195940457,SathvikaTalari,,Unknown,2026-05-19,2026-05-18,Issue and PR (same day),2026-05-31,5,Repeat (2+ active days),5,2,2,2026-05-19,2026-05-19,0,0,,True,True,2,3,6,3-4 days,3
+196166112,twinkle0tech,,Unknown,2026-05-21,2026-05-18,PR opened,2026-05-28,2,Repeat (2+ active days),1,1,1,2026-05-21,2026-05-21,0,0,,True,True,2,1,1,1 day,1
+196412873,dikshajha13,,Unknown,2026-06-05,2026-06-01,PR opened,2026-06-05,1,One-time (1 active day),0,1,1,2026-06-05,2026-06-05,0,0,,True,False,1,1,1,1 day,1
+197105342,kavin553,,Unknown,2026-06-17,2026-06-15,Issue opened,2026-06-19,2,Repeat (2+ active days),7,1,1,2026-06-19,2026-06-20,3,1,,False,False,1,2,3,2 days,2
+197385217,muskantamang-876,,Unknown,2026-05-19,2026-05-18,Issue opened,2026-05-19,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+197504322,Pavithra-git162,,Unknown,2026-05-28,2026-05-25,PR opened,2026-05-29,2,Repeat (2+ active days),0,2,2,2026-05-28,2026-05-28,0,0,,True,True,1,2,2,2 days,2
+198533733,Lalitya31,,Unknown,2026-05-14,2026-05-11,Issue opened,2026-05-17,2,Repeat (2+ active days),1,1,1,2026-05-17,2026-05-18,4,1,,True,True,1,2,4,2 days,2
+199109040,Naveen-Boddepalli,,Unknown,2026-05-15,2026-05-11,Issue and PR (same day),2026-05-15,1,One-time (1 active day),2,1,1,2026-05-15,2026-05-15,0,0,,True,False,1,1,1,1 day,1
+199348673,shaktipy,,Unknown,2026-05-20,2026-05-18,Issue opened,2026-05-22,2,Repeat (2+ active days),1,1,1,2026-05-22,2026-05-22,2,0,,True,True,1,2,3,2 days,2
+199501534,priya05-git,,Unknown,2026-05-15,2026-05-11,Issue and PR (same day),2026-07-10,10,Repeat (2+ active days),6,5,4,2026-05-15,2026-05-15,0,0,,True,True,8,3,4,3-4 days,3
+199802893,Kinara2020,,Unknown,2026-06-17,2026-06-15,Issue and PR (same day),2026-06-18,2,Repeat (2+ active days),4,3,3,2026-06-17,2026-06-17,0,0,,False,False,1,2,2,2 days,2
+200455304,Mohanapriya-sparks,,Unknown,2026-06-23,2026-06-22,Issue opened,2026-06-26,2,Repeat (2+ active days),2,1,1,2026-06-26,2026-06-28,5,2,,False,False,1,2,4,2 days,2
+200704242,abhi-nav-25,,Unknown,2026-05-16,2026-05-11,Issue and PR (same day),2026-05-17,2,Repeat (2+ active days),3,2,2,2026-05-16,2026-05-16,0,0,,True,True,1,2,2,2 days,2
+201922459,yuvraj-k-singh,,Unknown,2026-05-19,2026-05-18,Issue opened,2026-07-05,15,Repeat (2+ active days),19,18,16,2026-05-20,2026-05-20,1,0,,True,True,5,10,12,10+ days,5
+203292111,MoonLawlier,,Unknown,2026-05-17,2026-05-11,Issue and PR (same day),2026-05-17,1,One-time (1 active day),1,1,1,2026-05-17,2026-05-17,0,0,,True,False,1,1,1,1 day,1
+203988207,jainiksha,,Unknown,2026-06-28,2026-06-22,Issue opened,2026-06-29,2,Repeat (2+ active days),5,5,2,2026-06-29,2026-07-01,3,2,,False,False,1,2,2,2 days,2
+204580532,tejask011,,Unknown,2026-07-09,2026-07-06,Issue and PR (same day),2026-07-09,1,One-time (1 active day),1,1,1,2026-07-09,2026-07-11,2,2,,False,False,1,1,1,1 day,1
+205400433,sujitsingh8,,Unknown,2026-05-17,2026-05-11,Issue opened,2026-05-18,2,Repeat (2+ active days),4,2,2,2026-05-18,2026-05-18,1,0,,True,True,1,2,2,2 days,2
+205531328,alenalex-009,,Unknown,2026-05-17,2026-05-11,Issue opened,2026-05-17,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+205890543,prajwal2430,,Unknown,2026-06-17,2026-06-15,Issue opened,2026-06-18,2,Repeat (2+ active days),2,1,1,2026-06-18,2026-06-18,1,0,,False,False,1,2,2,2 days,2
+207132565,pragya-manna,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-06-05,3,Repeat (2+ active days),3,1,1,2026-05-19,2026-05-19,4,0,,True,True,3,1,1,1 day,1
+207337045,thedaripanator,,Unknown,2026-05-29,2026-05-25,Issue opened,2026-05-29,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+207503793,Mohit-001-hash,,Unknown,2026-07-07,2026-07-06,PR opened,2026-07-07,1,One-time (1 active day),0,1,1,2026-07-07,2026-07-08,1,1,,False,False,1,1,1,1 day,1
+207592368,HarshitaShakya,,Unknown,2026-05-25,2026-05-25,PR opened,2026-06-01,4,Repeat (2+ active days),3,3,3,2026-05-25,2026-05-25,0,0,,True,True,1,4,8,3-4 days,3
+207842730,bhavyapandiya29,,Unknown,2026-05-21,2026-05-18,PR opened,2026-05-27,3,Repeat (2+ active days),2,1,1,2026-05-21,2026-05-21,0,0,,True,True,2,2,2,2 days,2
+208289052,tanishkakora,,Unknown,2026-05-17,2026-05-11,Issue and PR (same day),2026-05-17,1,One-time (1 active day),2,1,1,2026-05-17,2026-05-17,0,0,,True,False,1,1,1,1 day,1
+208905651,basantnema31,,Unknown,2026-05-27,2026-05-25,PR opened,2026-06-10,7,Repeat (2+ active days),15,8,7,2026-05-27,2026-06-03,7,0,,True,True,2,4,8,3-4 days,3
+209313367,Kirtan-pc,,Unknown,2026-06-23,2026-06-22,Issue opened,2026-07-12,11,Repeat (2+ active days),25,19,19,2026-06-24,2026-06-24,1,0,,False,False,3,8,11,5-9 days,4
+209354813,dhanushrajvr,,Unknown,2026-05-15,2026-05-11,PR opened,2026-06-08,6,Repeat (2+ active days),5,5,4,2026-05-15,2026-05-16,1,0,,True,True,3,3,3,3-4 days,3
+211626747,Sthitips,,Unknown,2026-05-25,2026-05-25,Issue opened,2026-05-25,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+212301549,Charan2607,,Unknown,2026-05-17,2026-05-11,Issue opened,2026-05-17,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+212385458,artic2702,,Unknown,2026-05-20,2026-05-18,Issue opened,2026-05-25,4,Repeat (2+ active days),3,2,2,2026-05-21,2026-05-21,1,0,,True,True,1,4,6,3-4 days,3
+213995806,PRODHOSH,,Unknown,2026-05-15,2026-05-11,PR opened,2026-05-15,1,One-time (1 active day),0,1,1,2026-05-15,2026-05-15,0,0,,True,False,1,1,1,1 day,1
+214105676,AnushkaJagtap22,,Unknown,2026-05-15,2026-05-11,PR opened,2026-05-16,2,Repeat (2+ active days),1,1,1,2026-05-15,2026-05-16,1,1,,True,True,1,2,2,2 days,2
+214174291,PraneshJha1038,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-05-15,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+215467730,Aqifcodes,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-05-16,2,Repeat (2+ active days),2,1,1,2026-05-16,2026-05-16,1,0,,True,True,1,2,2,2 days,2
+216181693,Shivi-Srivastava-4444,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-05-17,2,Repeat (2+ active days),2,1,1,2026-05-17,2026-05-17,2,0,,True,True,1,2,3,2 days,2
+216298840,pari-dubey1,,Unknown,2026-05-27,2026-05-25,Issue opened,2026-05-27,1,One-time (1 active day),2,0,0,,,,,,True,False,1,1,1,1 day,1
+216841951,Facelessism,,Unknown,2026-05-15,2026-05-11,Issue and PR (same day),2026-07-13,20,Repeat (2+ active days),18,16,16,2026-05-15,2026-05-15,0,0,,True,True,4,11,12,10+ days,5
+217148743,PragatiNigam29,,Unknown,2026-05-15,2026-05-11,Issue and PR (same day),2026-05-15,1,One-time (1 active day),1,1,1,2026-05-15,2026-05-15,0,0,,True,False,1,1,1,1 day,1
+217351471,Shirivarshini,,Unknown,2026-05-27,2026-05-25,PR opened,2026-05-27,1,One-time (1 active day),0,1,0,,,,,,True,False,1,1,1,1 day,1
+217958980,nancy-verma780,,Unknown,2026-05-27,2026-05-25,Issue opened,2026-05-27,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+218116376,Ishita-varshney,,Unknown,2026-05-14,2026-05-11,Issue opened,2026-05-27,5,Repeat (2+ active days),3,2,2,2026-05-17,2026-05-19,5,2,,True,True,3,2,4,2 days,2
+218188439,DeepeshKafalatiya,,Unknown,2026-06-18,2026-06-15,Issue opened,2026-06-25,2,Repeat (2+ active days),3,1,1,2026-06-25,2026-06-25,7,0,,False,False,2,1,1,1 day,1
+218444211,Saloni885,,Unknown,2026-06-10,2026-06-08,Issue and PR (same day),2026-06-10,1,One-time (1 active day),1,1,1,2026-06-10,2026-06-10,0,0,,True,False,1,1,1,1 day,1
+218634091,TheBinaryAVA,,Unknown,2026-05-12,2026-05-11,PR opened,2026-05-12,1,One-time (1 active day),0,1,1,2026-05-12,2026-05-12,0,0,,True,False,1,1,1,1 day,1
+218762472,sanzzzz-g,,Unknown,2026-05-12,2026-05-11,Issue and PR (same day),2026-05-15,2,Repeat (2+ active days),1,2,2,2026-05-12,2026-05-12,0,0,,True,True,1,2,4,2 days,2
+219294087,madhavcodes25,,Unknown,2026-05-15,2026-05-11,Issue and PR (same day),2026-06-08,12,Repeat (2+ active days),20,11,11,2026-05-15,2026-05-15,0,0,,True,True,2,11,14,10+ days,5
+219784990,AbhijeetMukherjee-ML,,Unknown,2026-05-14,2026-05-11,Issue opened,2026-06-24,21,Repeat (2+ active days),20,13,13,2026-05-15,2026-05-15,1,0,,True,True,3,15,21,10+ days,5
+219785617,PIYUSH-NEXTGEN,,Unknown,2026-05-16,2026-05-11,Issue opened,2026-05-23,7,Repeat (2+ active days),11,8,8,2026-05-17,2026-05-17,1,0,,True,True,1,7,8,5-9 days,4
+220389504,Juhi4433,,Unknown,2026-05-14,2026-05-11,Issue opened,2026-05-15,2,Repeat (2+ active days),1,1,1,2026-05-15,2026-05-15,1,0,,True,True,1,2,2,2 days,2
+220483717,sanrishi,,Unknown,2026-06-17,2026-06-15,Issue and PR (same day),2026-06-17,1,One-time (1 active day),5,6,2,2026-06-17,2026-06-17,0,0,,False,False,1,1,1,1 day,1
+220555352,savniagrawal1701,,Unknown,2026-05-22,2026-05-18,Issue opened,2026-05-22,1,One-time (1 active day),2,0,0,,,,,,True,False,1,1,1,1 day,1
+220623325,Tech4Aditya,,Unknown,2026-05-16,2026-05-11,Issue and PR (same day),2026-07-13,17,Repeat (2+ active days),14,8,8,2026-05-16,2026-05-16,0,0,,True,True,7,10,11,10+ days,5
+221671733,Yugal0708,,Unknown,2026-06-25,2026-06-22,Issue opened,2026-06-25,1,One-time (1 active day),1,0,0,,,,,,False,False,1,1,1,1 day,1
+221815126,himanshu931588-cmd,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-05-15,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+221859950,Abhishek-Satyarum,,Unknown,2026-05-24,2026-05-18,Issue opened,2026-07-02,3,Repeat (2+ active days),2,2,2,2026-05-28,2026-05-28,4,0,,True,True,3,1,1,1 day,1
+222474436,Sahitya0805,,Unknown,2026-07-10,2026-07-06,PR opened,2026-07-10,1,One-time (1 active day),0,1,0,,,,,,False,False,1,1,1,1 day,1
+223012323,leonagoel,,Unknown,2026-05-25,2026-05-25,Issue opened,2026-05-25,1,One-time (1 active day),2,0,0,,,,,,True,False,1,1,1,1 day,1
+223036246,Kritika200520,,Unknown,2026-05-25,2026-05-25,Issue opened,2026-05-25,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+224131396,yughpatel,,Unknown,2026-06-12,2026-06-08,Issue opened,2026-06-20,3,Repeat (2+ active days),1,2,1,2026-06-16,2026-06-22,10,2,,True,True,3,1,1,1 day,1
+224148534,NileshRaut2601,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-05-17,3,Repeat (2+ active days),1,2,2,2026-05-16,2026-05-16,1,0,,True,True,1,3,3,3-4 days,3
+224205062,Kunal241207,,Unknown,2026-05-15,2026-05-11,Issue and PR (same day),2026-05-18,4,Repeat (2+ active days),6,7,6,2026-05-15,2026-05-15,0,0,,True,True,1,4,4,3-4 days,3
+224283067,Khushiii008,,Unknown,2026-06-02,2026-06-01,Issue opened,2026-06-02,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+224356570,Saubhagya1621,,Unknown,2026-07-10,2026-07-06,Issue opened,2026-07-12,2,Repeat (2+ active days),2,2,2,2026-07-12,2026-07-12,2,0,,False,False,1,2,3,2 days,2
+224398788,vatsanshika923-prog,,Unknown,2026-06-17,2026-06-15,Issue opened,2026-06-17,1,One-time (1 active day),1,0,0,,,,,,False,False,1,1,1,1 day,1
+225429234,Vanshikakhasat,,Unknown,2026-05-15,2026-05-11,PR opened,2026-05-15,1,One-time (1 active day),0,1,1,2026-05-15,2026-05-15,0,0,,True,False,1,1,1,1 day,1
+225525809,shreyasgawande19,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-05-16,2,Repeat (2+ active days),2,1,1,2026-05-16,2026-05-16,1,0,,True,True,1,2,2,2 days,2
+225892437,jyotish6699,,Unknown,2026-05-15,2026-05-11,PR opened,2026-07-14,21,Repeat (2+ active days),17,14,12,2026-05-15,2026-05-15,0,0,,True,True,9,5,6,5-9 days,4
+226172213,Shital861,,Unknown,2026-05-22,2026-05-18,Issue opened,2026-06-01,5,Repeat (2+ active days),5,3,2,2026-05-23,2026-05-23,1,0,,True,True,2,3,3,3-4 days,3
+227643073,Lavanya-Talele,,Unknown,2026-05-16,2026-05-11,Issue and PR (same day),2026-06-17,5,Repeat (2+ active days),10,3,3,2026-05-16,2026-05-16,0,0,,True,True,2,4,6,3-4 days,3
+227721608,Bhairavi-28,,Unknown,2026-05-10,2026-05-04,Issue opened,2026-05-15,4,Repeat (2+ active days),3,2,2,2026-05-11,2026-05-11,1,0,,True,True,1,4,6,3-4 days,3
+228304830,aarohiukey1311,,Unknown,2026-06-29,2026-06-29,Issue opened,2026-06-29,1,One-time (1 active day),1,0,0,,,,,,False,False,1,1,1,1 day,1
+228354777,palak-paliwal11,,Unknown,2026-05-27,2026-05-25,Issue opened,2026-05-31,2,Repeat (2+ active days),1,1,1,2026-05-31,2026-05-31,4,0,,True,True,2,1,1,1 day,1
+228574323,ankitasahu83964,,Unknown,2026-06-11,2026-06-08,Issue opened,2026-06-11,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+228898684,developer-yash03,,Unknown,2026-05-14,2026-05-11,Issue opened,2026-06-12,8,Repeat (2+ active days),6,3,3,2026-05-17,2026-05-17,3,0,,True,True,3,4,9,3-4 days,3
+228965106,Swathy-S-08,,Unknown,2026-05-25,2026-05-25,Issue opened,2026-05-31,2,Repeat (2+ active days),1,1,1,2026-05-31,2026-05-31,6,0,,True,True,2,1,1,1 day,1
+228987275,parulpaliwal01,,Unknown,2026-05-18,2026-05-18,Issue opened,2026-06-23,4,Repeat (2+ active days),2,2,2,2026-05-19,2026-05-19,1,0,,True,True,2,2,2,2 days,2
+229417211,r-sushanth08,,Unknown,2026-05-12,2026-05-11,Issue opened,2026-05-17,2,Repeat (2+ active days),1,1,1,2026-05-17,2026-05-19,7,2,,True,True,2,1,1,1 day,1
+229800285,Jwngma-basumatary,,Unknown,2026-05-21,2026-05-18,Issue opened,2026-05-21,1,One-time (1 active day),2,0,0,,,,,,True,False,1,1,1,1 day,1
+230410504,gatiksolanki13-netizen,,Unknown,2026-05-13,2026-05-11,Issue opened,2026-05-15,2,Repeat (2+ active days),1,1,1,2026-05-15,2026-05-15,2,0,,True,True,1,2,3,2 days,2
+230597271,Aarju247,,Unknown,2026-05-26,2026-05-25,Issue opened,2026-05-26,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+230661478,aaniya22,,Unknown,2026-07-06,2026-07-06,PR opened,2026-07-11,2,Repeat (2+ active days),0,2,2,2026-07-06,2026-07-08,2,2,,False,False,2,1,1,1 day,1
+231290390,dev-2006-prt,,Unknown,2026-06-17,2026-06-15,Issue opened,2026-06-18,2,Repeat (2+ active days),1,1,1,2026-06-18,2026-06-18,1,0,,False,False,1,2,2,2 days,2
+231430167,sangitabera,,Unknown,2026-05-17,2026-05-11,Issue and PR (same day),2026-05-22,4,Repeat (2+ active days),5,3,3,2026-05-17,2026-05-19,2,2,,True,True,1,4,6,3-4 days,3
+232145023,deepsikha-dash,,Unknown,2026-06-11,2026-06-08,Issue opened,2026-06-11,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+232215635,anujsharma8d,,Unknown,2026-05-17,2026-05-11,Issue and PR (same day),2026-07-14,29,Repeat (2+ active days),38,32,29,2026-05-17,2026-05-17,0,0,,True,True,5,10,15,10+ days,5
+232444872,mrudulaa11,,Unknown,2026-06-17,2026-06-15,Issue opened,2026-06-23,2,Repeat (2+ active days),2,1,1,2026-06-23,2026-06-23,6,0,,False,False,2,1,1,1 day,1
+232599506,Yogender-verma,,Unknown,2026-06-06,2026-06-01,Issue opened,2026-06-08,2,Repeat (2+ active days),1,1,1,2026-06-08,2026-06-08,2,0,,True,True,1,2,3,2 days,2
+232599660,Vinanthi07,,Unknown,2026-05-16,2026-05-11,Issue and PR (same day),2026-05-16,1,One-time (1 active day),2,2,2,2026-05-16,2026-05-16,0,0,,True,False,1,1,1,1 day,1
+233718359,ruhelamahi7-code,,Unknown,2026-06-17,2026-06-15,Issue opened,2026-07-11,7,Repeat (2+ active days),4,3,3,2026-06-18,2026-06-18,1,0,,False,False,2,6,7,5-9 days,4
+233735483,nimkarprachi17,,Unknown,2026-05-16,2026-05-11,Issue and PR (same day),2026-05-17,2,Repeat (2+ active days),4,3,3,2026-05-16,2026-05-16,0,0,,True,True,1,2,2,2 days,2
+234034730,unknown-tech-ui,,Unknown,2026-06-07,2026-06-01,Issue and PR (same day),2026-06-07,1,One-time (1 active day),1,1,1,2026-06-07,2026-06-08,1,1,,True,False,1,1,1,1 day,1
+234044687,Alakh-gupta,,Unknown,2026-05-20,2026-05-18,Issue opened,2026-05-20,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+234830795,Alluri-Krishna-Chaitanya,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-05-15,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+236175867,Sreekuttan-007,,Unknown,2026-05-15,2026-05-11,Issue and PR (same day),2026-05-15,1,One-time (1 active day),2,1,1,2026-05-15,2026-05-15,0,0,,True,False,1,1,1,1 day,1
+236209083,snehacodes-2906,,Unknown,2026-05-16,2026-05-11,Issue opened,2026-05-17,2,Repeat (2+ active days),1,1,1,2026-05-17,2026-05-17,1,0,,True,True,1,2,2,2 days,2
+236613297,akshara200829-lgtm,,Unknown,2026-07-10,2026-07-06,Issue opened,2026-07-12,2,Repeat (2+ active days),2,2,2,2026-07-12,2026-07-12,2,0,,False,False,1,2,3,2 days,2
+236889064,NidhiS-7,,Unknown,2026-05-17,2026-05-11,Issue opened,2026-05-19,2,Repeat (2+ active days),2,1,1,2026-05-19,2026-05-19,2,0,,True,True,1,2,3,2 days,2
+237398764,misthykoshta05-design,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-05-15,1,One-time (1 active day),2,0,0,,,,,,True,False,1,1,1,1 day,1
+238389461,Nencypatel21,,Unknown,2026-05-22,2026-05-18,Issue opened,2026-05-23,2,Repeat (2+ active days),1,1,1,2026-05-23,2026-05-24,2,1,,True,True,1,2,2,2 days,2
+239515091,bhavyasanthoshi02,,Unknown,2026-06-11,2026-06-08,Issue opened,2026-06-20,2,Repeat (2+ active days),4,1,1,2026-06-20,2026-06-20,9,0,,True,True,2,1,1,1 day,1
+239560652,jeetrouth,,Unknown,2026-05-18,2026-05-18,Issue opened,2026-05-19,2,Repeat (2+ active days),2,1,1,2026-05-19,2026-05-19,1,0,,True,True,1,2,2,2 days,2
+239862697,mayurigade-hub,,Unknown,2026-07-02,2026-06-29,Issue opened,2026-07-11,6,Repeat (2+ active days),9,6,6,2026-07-06,2026-07-08,6,2,,False,False,2,5,6,5-9 days,4
+239924897,ushahusha2007-afk,,Unknown,2026-05-17,2026-05-11,Issue opened,2026-05-17,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+239929874,shreyasarote7717-cyber,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-05-16,2,Repeat (2+ active days),1,1,1,2026-05-16,2026-05-16,1,0,,True,True,1,2,2,2 days,2
+240528775,AlishaGarg-hash,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-06-15,2,Repeat (2+ active days),2,0,0,,,,,,True,False,2,1,1,1 day,1
+241466120,avzuha,,Unknown,2026-05-19,2026-05-18,Issue opened,2026-06-02,6,Repeat (2+ active days),6,3,3,2026-05-20,2026-05-20,1,0,,True,True,2,5,5,5-9 days,4
+242000265,nishtha-agarwal-211,,Unknown,2026-05-15,2026-05-11,Issue and PR (same day),2026-07-15,30,Repeat (2+ active days),46,32,31,2026-05-15,2026-05-15,0,0,,True,True,6,18,22,10+ days,5
+243364071,aspartic-gthb,,Unknown,2026-05-18,2026-05-18,Issue opened,2026-05-25,3,Repeat (2+ active days),2,2,2,2026-05-21,2026-05-21,3,0,,True,True,2,2,4,2 days,2
+243520278,sanskarpatil30,,Unknown,2026-05-20,2026-05-18,PR opened,2026-05-20,1,One-time (1 active day),0,1,0,,,,,,True,False,1,1,1,1 day,1
+244294956,Manav5234,,Unknown,2026-05-18,2026-05-18,Issue opened,2026-05-18,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+245378179,parasmani-dev,,Unknown,2026-05-12,2026-05-11,Issue opened,2026-05-15,3,Repeat (2+ active days),3,3,3,2026-05-15,2026-05-15,3,0,,True,True,1,3,4,3-4 days,3
+245673893,SARTHAKJINDAL1,,Unknown,2026-05-20,2026-05-18,Issue and PR (same day),2026-06-03,2,Repeat (2+ active days),4,2,0,,,,,,True,True,2,1,1,1 day,1
+245865901,nene-hana,,Unknown,2026-05-10,2026-05-04,PR opened,2026-05-16,2,Repeat (2+ active days),1,1,1,2026-05-10,2026-05-11,1,1,,True,True,2,1,1,1 day,1
+246239047,kashviporwal-byte,,Unknown,2026-06-08,2026-06-08,Issue opened,2026-06-08,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+247615707,Pratikshya32,,Unknown,2026-05-23,2026-05-18,Issue and PR (same day),2026-05-26,2,Repeat (2+ active days),19,16,8,2026-05-23,2026-05-24,1,1,,True,True,1,2,4,2 days,2
+248929721,ash-heinz,,Unknown,2026-05-15,2026-05-11,Issue and PR (same day),2026-05-19,4,Repeat (2+ active days),4,3,3,2026-05-15,2026-05-15,0,0,,True,True,1,4,5,3-4 days,3
+250141391,S0412-2007,,Unknown,2026-06-11,2026-06-08,Issue opened,2026-06-11,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+250202318,yash1567,,Unknown,2026-05-18,2026-05-18,PR opened,2026-05-18,1,One-time (1 active day),0,1,0,,,,,,True,False,1,1,1,1 day,1
+250786686,manthanukhalkar029,,Unknown,2026-05-23,2026-05-18,Issue opened,2026-05-23,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+251003238,Mahantesh-Madalgi,,Unknown,2026-05-16,2026-05-11,Issue opened,2026-05-16,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+251137305,snehanair-486,,Unknown,2026-05-18,2026-05-18,Issue and PR (same day),2026-05-29,7,Repeat (2+ active days),9,6,6,2026-05-18,2026-05-18,0,0,,True,True,2,6,7,5-9 days,4
+251286515,codewithakshyaaa,,Unknown,2026-05-12,2026-05-11,Issue opened,2026-05-16,3,Repeat (2+ active days),2,1,1,2026-05-15,2026-05-15,3,0,,True,True,1,3,5,3-4 days,3
+251817222,HarshSaini-in,,Unknown,2026-05-11,2026-05-11,Issue opened,2026-05-16,2,Repeat (2+ active days),1,1,0,,,,,,True,True,2,1,1,1 day,1
+252449924,siddhipatel0707-cpu,,Unknown,2026-05-17,2026-05-11,Issue opened,2026-05-17,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+252872613,ananyajoshi-cseai,,Unknown,2026-06-16,2026-06-15,Issue opened,2026-06-16,1,One-time (1 active day),1,0,0,,,,,,False,False,1,1,1,1 day,1
+253415262,Diksha57-git,,Unknown,2026-05-15,2026-05-11,Issue and PR (same day),2026-05-22,3,Repeat (2+ active days),3,2,2,2026-05-15,2026-05-15,0,0,,True,True,2,2,2,2 days,2
+253641624,naina-kashyap,,Unknown,2026-05-15,2026-05-11,Issue opened,2026-05-23,2,Repeat (2+ active days),1,1,1,2026-05-23,2026-05-24,9,1,,True,True,2,1,1,1 day,1
+254690825,ADB-XXV,,Unknown,2026-05-16,2026-05-11,Issue opened,2026-05-16,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+254929128,Devexhhh,,Unknown,2026-05-12,2026-05-11,Issue opened,2026-05-16,2,Repeat (2+ active days),1,1,1,2026-05-16,2026-05-16,4,0,,True,True,2,1,1,1 day,1
+256139307,Harini-2811,,Unknown,2026-06-22,2026-06-22,Issue opened,2026-06-23,2,Repeat (2+ active days),2,0,0,,,,,,False,False,1,2,2,2 days,2
+257513812,ayushyadav0707,,Unknown,2026-05-12,2026-05-11,Issue opened,2026-05-15,3,Repeat (2+ active days),4,3,3,2026-05-15,2026-05-15,3,0,,True,True,1,3,4,3-4 days,3
+258768282,Arun35-wolf,,Unknown,2026-05-13,2026-05-11,Issue opened,2026-05-24,2,Repeat (2+ active days),1,1,1,2026-05-24,2026-05-24,11,0,,True,True,2,1,1,1 day,1
+260001286,ashrion,,Unknown,2026-07-11,2026-07-06,Issue and PR (same day),2026-07-11,1,One-time (1 active day),28,28,0,,,,,,False,False,1,1,1,1 day,1
+260125127,MahiPardhi1,,Unknown,2026-06-18,2026-06-15,Issue opened,2026-06-18,1,One-time (1 active day),1,0,0,,,,,,False,False,1,1,1,1 day,1
+261551843,Suhani-ai-dev,,Unknown,2026-05-17,2026-05-11,Issue opened,2026-05-18,2,Repeat (2+ active days),3,1,1,2026-05-18,2026-05-18,1,0,,True,True,1,2,2,2 days,2
+262147427,puvvalasanjanagayathri-eng,,Unknown,2026-05-31,2026-05-25,Issue opened,2026-05-31,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+268998709,adi-code-28,,Unknown,2026-06-09,2026-06-08,Issue opened,2026-06-09,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+269477746,akshith0107,,Unknown,2026-05-31,2026-05-25,Issue opened,2026-05-31,1,One-time (1 active day),1,0,0,,,,,,True,False,1,1,1,1 day,1
+271918884,aanyabansal-22,,Unknown,2026-06-18,2026-06-15,Issue opened,2026-06-18,1,One-time (1 active day),1,0,0,,,,,,False,False,1,1,1,1 day,1
+272561291,iamprasoon2006-cell,,Unknown,2026-05-13,2026-05-11,Issue and PR (same day),2026-05-13,1,One-time (1 active day),1,1,1,2026-05-13,2026-05-13,0,0,,True,False,1,1,1,1 day,1
+276020288,Dippp10-ally,,Unknown,2026-06-06,2026-06-01,Issue and PR (same day),2026-06-06,1,One-time (1 active day),1,1,0,,,,,,True,False,1,1,1,1 day,1
+280904921,sahitya0xsingh,,Unknown,2026-07-04,2026-06-29,Issue opened,2026-07-10,3,Repeat (2+ active days),7,2,1,2026-07-09,2026-07-11,7,1,,False,False,2,2,2,2 days,2
+284741955,2008mokshitatiwari-del,,Unknown,2026-05-15,2026-05-11,PR opened,2026-05-15,1,One-time (1 active day),0,1,0,,,,,,True,False,1,1,1,1 day,1
+49699333,dependabot[bot],,Yes,2026-05-24,2026-05-18,PR opened,2026-06-14,6,Repeat (2+ active days),0,10,10,2026-05-24,2026-05-24,0,0,,True,True,4,3,4,3-4 days,3
+73781310,samarthchawla2005,,Unknown,2026-05-25,2026-05-25,Issue opened,2026-06-04,4,Repeat (2+ active days),5,4,3,2026-05-26,2026-05-26,1,0,,True,True,2,3,4,3-4 days,3
+76993929,Muskan2320,,Unknown,2026-07-02,2026-06-29,PR opened,2026-07-02,1,One-time (1 active day),0,1,0,,,,,,False,False,1,1,1,1 day,1
+82096691,SumedhaPhadnis,,Unknown,2026-06-26,2026-06-22,Issue opened,2026-06-26,1,One-time (1 active day),2,0,0,,,,,,False,False,1,1,1,1 day,1
+83984051,Tiago-Vier-Preto,,Unknown,2026-05-11,2026-05-11,PR opened,2026-05-11,1,One-time (1 active day),0,1,1,2026-05-11,2026-05-11,0,0,,True,False,1,1,1,1 day,1
+85025101,mahi-8758,,Unknown,2026-05-10,2026-05-04,Issue opened,2026-05-27,6,Repeat (2+ active days),4,2,2,2026-05-13,2026-05-13,3,0,,True,True,2,3,7,3-4 days,3
+85843092,mrinmoyChakraborty-mrinox,,Unknown,2026-05-16,2026-05-11,Issue and PR (same day),2026-05-18,2,Repeat (2+ active days),2,2,2,2026-05-16,2026-05-16,0,0,,True,True,1,2,3,2 days,2
+86910014,notslazer,,Unknown,2026-06-18,2026-06-15,Issue opened,2026-06-18,1,One-time (1 active day),1,0,0,,,,,,False,False,1,1,1,1 day,1
+90855180,Ashvin-KS,,Unknown,2026-05-20,2026-05-18,Issue and PR (same day),2026-06-23,14,Repeat (2+ active days),18,10,6,2026-05-20,2026-05-20,0,0,,True,True,3,7,13,5-9 days,4

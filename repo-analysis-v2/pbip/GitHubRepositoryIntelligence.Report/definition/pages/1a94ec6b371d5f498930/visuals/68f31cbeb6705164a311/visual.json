@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "68f31cbeb6705164a311",
+  "position": {
+    "x": 250,
+    "y": 538,
+    "z": 17000,
+    "height": 60,
+    "width": 1000,
+    "tabOrder": 17000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Approximation: consecutive active dates with a gap of at most 3 calendar days. A 3-calendar-day gap can span 49 to 95 hours, so this is not the exact 72-hour rule.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#2B3340"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

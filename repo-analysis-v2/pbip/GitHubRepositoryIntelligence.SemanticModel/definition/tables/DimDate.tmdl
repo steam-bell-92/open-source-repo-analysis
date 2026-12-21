@@ -1,0 +1,98 @@
+table DimDate
+	lineageTag: aa53b619-b8b0-524e-8859-28da688103c4
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: dd mmm yyyy
+		lineageTag: 98ee11d8-4736-530b-9ded-22779cb75b23
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: cd24e477-3a08-5752-8a47-106de60efc69
+		summarizeBy: none
+		sourceColumn: Year
+
+	column MonthNum
+		dataType: int64
+		formatString: 0
+		lineageTag: 6a166a93-0f68-5591-8059-983e6cdaf016
+		summarizeBy: none
+		sourceColumn: MonthNum
+
+	column MonthName
+		dataType: string
+		lineageTag: 7a582e56-54a6-5f62-8ff6-d01deb349ad1
+		summarizeBy: none
+		sourceColumn: MonthName
+		sortByColumn: MonthNum
+
+	column YearMonth
+		dataType: string
+		lineageTag: 0845cd9c-b504-514a-914d-d68127c0c0d2
+		summarizeBy: none
+		sourceColumn: YearMonth
+		sortByColumn: YearMonthSort
+
+	column YearMonthSort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 03f82470-eac8-555a-8ade-c206feb7f881
+		summarizeBy: none
+		sourceColumn: YearMonthSort
+
+	column WeekStart
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 8c2e41e6-6253-50d2-8c3a-32eed2b592ca
+		summarizeBy: none
+		sourceColumn: WeekStart
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column WeekLabel
+		dataType: string
+		lineageTag: 131fc4a3-62f6-515c-9c73-2fe6059a1771
+		summarizeBy: none
+		sourceColumn: WeekLabel
+
+	column DayOfWeekNum
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2cf42fca-dfba-5e65-abb9-77c09762afb9
+		summarizeBy: none
+		sourceColumn: DayOfWeekNum
+
+	column DayName
+		dataType: string
+		lineageTag: 083bfe87-11a2-5758-a45e-486813ae3957
+		summarizeBy: none
+		sourceColumn: DayName
+		sortByColumn: DayOfWeekNum
+
+	column IsAsOfDate
+		dataType: boolean
+		lineageTag: f6079e02-2f0f-552a-8168-a83cb6a6b40d
+		summarizeBy: none
+		sourceColumn: IsAsOfDate
+
+	partition DimDate = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(Text.TrimEnd(DataFolder, "\") & "\dim_date.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"Date", type date}, {"Year", Int64.Type}, {"MonthNum", Int64.Type}, {"MonthName", type text}, {"YearMonth", type text}, {"YearMonthSort", Int64.Type}, {"WeekStart", type date}, {"WeekLabel", type text}, {"DayOfWeekNum", Int64.Type}, {"DayName", type text}, {"IsAsOfDate", type logical}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

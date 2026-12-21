@@ -1,0 +1,78 @@
+table Meta
+	lineageTag: 3b0e4d12-0861-5428-a348-2f347ee97672
+
+	column AsOfDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 56958b95-08fd-5467-8518-729a360eef41
+		summarizeBy: none
+		sourceColumn: AsOfDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column DataSource
+		dataType: string
+		lineageTag: 85cd0600-eff5-5e25-b78e-53079017c47e
+		summarizeBy: none
+		sourceColumn: DataSource
+
+	column TimestampPrecision
+		dataType: string
+		lineageTag: f9e84759-52c2-5ca7-8cb4-0c29c156037c
+		summarizeBy: none
+		sourceColumn: TimestampPrecision
+
+	column HasHourPrecision
+		dataType: boolean
+		isHidden
+		lineageTag: a17982b7-04f3-505c-b96b-e06486cac76f
+		summarizeBy: none
+		sourceColumn: HasHourPrecision
+
+	column BuiltAtUtc
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn:ss
+		lineageTag: 241ae208-c28c-55dd-8bbd-94ecca6eeff7
+		summarizeBy: none
+		sourceColumn: BuiltAtUtc
+
+	column PipelineVersion
+		dataType: string
+		lineageTag: 36643190-cab2-5867-8db6-984b49000f26
+		summarizeBy: none
+		sourceColumn: PipelineVersion
+
+	column Repo
+		dataType: string
+		lineageTag: 03ab27b6-3f82-54f0-94c1-159be508a38c
+		summarizeBy: none
+		sourceColumn: Repo
+
+	column RetentionWindowDays
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: c6cf937d-a3b6-57f5-adfe-2ca8069624ab
+		summarizeBy: none
+		sourceColumn: RetentionWindowDays
+
+	column SequenceGapDays
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 5e71f1b9-ef19-5b0a-91da-26b0ef905702
+		summarizeBy: none
+		sourceColumn: SequenceGapDays
+
+	partition Meta = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(Text.TrimEnd(DataFolder, "\") & "\meta.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"AsOfDate", type date}, {"DataSource", type text}, {"TimestampPrecision", type text}, {"HasHourPrecision", type logical}, {"BuiltAtUtc", type datetime}, {"PipelineVersion", type text}, {"Repo", type text}, {"RetentionWindowDays", Int64.Type}, {"SequenceGapDays", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

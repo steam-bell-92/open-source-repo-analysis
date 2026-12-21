@@ -1,0 +1,52 @@
+table PunchCard
+	lineageTag: 9aef8ea5-a4ef-5159-8880-8cd727965191
+
+	column DayOfWeek
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: d72f0cb4-697c-5d11-889d-9f4a860507e8
+		summarizeBy: none
+		sourceColumn: DayOfWeek
+
+	column HourOfDay
+		dataType: int64
+		formatString: 0
+		lineageTag: f3d16ca8-e1d7-571f-acea-d6e0d0b4a3db
+		summarizeBy: none
+		sourceColumn: HourOfDay
+
+	column NumberOfCommits
+		dataType: int64
+		formatString: 0
+		lineageTag: 6948b057-9bf9-5328-bd0b-6d2adfbb0e5d
+		summarizeBy: none
+		sourceColumn: NumberOfCommits
+
+	column Source
+		dataType: string
+		lineageTag: 12ab3fd6-4ac1-52ac-848a-dfa58f154bf1
+		summarizeBy: none
+		sourceColumn: Source
+
+	column DayName
+		dataType: string
+		lineageTag: 52a3cd41-c605-5b7e-a182-44c8a82e7649
+		summarizeBy: none
+		sourceColumn: DayName
+		sortByColumn: DayOfWeek
+
+	partition PunchCard = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(Text.TrimEnd(DataFolder, "\") & "\punch_card.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"DayOfWeek", Int64.Type}, {"HourOfDay", Int64.Type}, {"NumberOfCommits", Int64.Type}, {"Source", type text}, {"DayName", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

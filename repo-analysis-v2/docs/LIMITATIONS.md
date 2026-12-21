@@ -1,0 +1,11 @@
+# Limitations and assumptions
+**Desktop verification status.** The user reported that an earlier V2 revision opened and refreshed in Power BI Desktop, its DAX queries executed, and all seven pages rendered. This audit did not independently repeat those engine checks. The newly added issue-state and PR-outcome slicers, and the corresponding phone-layout reflow, require Desktop interaction and rendering checks. Static checks resolve visual/model references and DAX references; the local validator uses bundled fallback schemas, so exact-version schema validation is not claimed.
+**Date-only data (V1 snapshot).** No hour-level analysis; same-day events are 0 days; the exact 72-hour rule is impossible; sequences are an approximation (a 3-calendar-day gap spans 49-95 hours). Time zone of the V1 truncation is unknown (live data is UTC).
+**Contributor definition.** Issue and PR authors only (commit authors, commenters, reviewers are absent). Bot accounts cannot be identified at snapshot precision (`IsBot = Unknown`, except names ending `[bot]`).
+**Funnel and health interpretation.** First-observed contributors, PR authors and merged-PR authors are not guaranteed to be nested populations, so the report does not present them as a sequential conversion funnel. No composite repository-health score or bus-factor claim is used; the available snapshot does not support a defensible universal threshold or full contributor-activity coverage.
+**Window.** Data runs 10 May to 15 Jul 2026 (66 days). First-observed means earliest issue/PR creation date available in this dataset; it is not proof of a first-ever contribution unless the snapshot covers the repository's full history. Later weekly cohorts are tiny and recent cohorts are right-censored (handled via `IsObserved`/eligibility).
+**History.** Only current state and one closed date exist: reopens and state transitions cannot be reconstructed, so backlog history is approximate where items were reopened.
+**Missing items.** 4 of issue/PR numbers 1-1696 are absent from the data (cause unknown).
+**Punch card.** All-time commits by weekday/hour with no date or author key.
+**Provenance.** How V1 produced the PR `Created_date`/`Closed_date` columns is unverifiable; V2 values were taken as stored.
+**Retention uses issue/PR creation only.** A contributor who only commented or reviewed is not "active".

@@ -1,0 +1,139 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 954.80198931907262,
+            "y": 176.88047778220368
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "166092ae-74ca-5f9e-a88d-5cbe5c67df5c",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 147.0077086089666,
+            "y": 303.76095556440714
+          },
+          "nodeIndex": "Activity",
+          "nodeLineageTag": "5ba2fd0a-cf03-5736-97e4-49cafda27876",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1238.8019893190726,
+            "y": 226.88047778220368
+          },
+          "nodeIndex": "CohortGrid",
+          "nodeLineageTag": "e8f5c1c6-7d46-5be9-9884-0c332c3fb2e0",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 433.83317932701959,
+            "y": 303.68453275702393
+          },
+          "nodeIndex": "Contributors",
+          "nodeLineageTag": "3bc9f246-7c4d-5690-840f-95deef5d4fa2",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 336.10696939749829,
+            "y": -49.954572717154974
+          },
+          "nodeIndex": "DimDate",
+          "nodeLineageTag": "aa53b619-b8b0-524e-8859-28da688103c4",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 720.8019893190725,
+            "y": -26.22825279821177
+          },
+          "nodeIndex": "Issues",
+          "nodeLineageTag": "ca68e4c1-3040-5205-83bb-0a75dd3eb2f5",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1522.8019893190726,
+            "y": 178.88047778220368
+          },
+          "nodeIndex": "Meta",
+          "nodeLineageTag": "3b0e4d12-0861-5428-a348-2f347ee97672",
+          "size": {
+            "height": 296,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 50,
+            "y": -50
+          },
+          "nodeIndex": "PullRequests",
+          "nodeLineageTag": "8d414623-af27-59da-a29d-c973d0aec7b9",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1806.8019893190726,
+            "y": 226.88047778220368
+          },
+          "nodeIndex": "PunchCard",
+          "nodeLineageTag": "9aef8ea5-a4ef-5159-8880-8cd727965191",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 100,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

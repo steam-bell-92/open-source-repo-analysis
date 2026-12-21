@@ -1,0 +1,441 @@
+table _Measures
+	lineageTag: 166092ae-74ca-5f9e-a88d-5cbe5c67df5c
+
+	/// Last date in the data (never NOW()).
+	measure 'As Of Date' = MAX(Meta[AsOfDate])
+		formatString: dd mmm yyyy
+		displayFolder: 0 Data context
+		lineageTag: 375d1af3-3e56-59bd-96cf-fb52f09b4ca5
+
+	/// TRUE only when the source carried real timestamps.
+	measure 'Has Hour Precision' = SELECTEDVALUE(Meta[HasHourPrecision], FALSE())
+		displayFolder: 0 Data context
+		lineageTag: d639ecf1-a4ba-5999-a08f-30124da8ef9d
+
+	measure 'Data Note' =
+			"Data coverage through " & FORMAT([As Of Date], "d mmm yyyy")
+			    & " | source: " & SWITCH(SELECTEDVALUE(Meta[DataSource]), "snapshot", "historical GitHub snapshot", "live", "locally extracted GitHub data", "unknown source")
+			    & " | live GitHub connection: not active"
+			    & " | dataset built " & FORMAT(MAX(Meta[BuiltAtUtc]), "yyyy-mm-dd hh:nn") & " UTC"
+			    & IF([Has Hour Precision], " | precision: hour-level", " | precision: date-only; hour durations unavailable")
+		displayFolder: 0 Data context
+		lineageTag: ce88bce8-50c9-5178-a8cc-7571043f27c6
+
+	measure 'Total Issues' = COUNTROWS(Issues)
+		formatString: #,0
+		displayFolder: 1 Issues
+		lineageTag: f909e59b-99c7-590c-b61c-3db37d7487d3
+
+	measure 'Open Issues' = CALCULATE(COUNTROWS(Issues), Issues[is_open] = TRUE())
+		formatString: #,0
+		displayFolder: 1 Issues
+		lineageTag: 8810e222-0d79-5de6-a1ec-91f4133ded98
+
+	measure 'Closed Issues' = CALCULATE(COUNTROWS(Issues), Issues[is_open] = FALSE())
+		formatString: #,0
+		displayFolder: 1 Issues
+		lineageTag: 25057dd7-fa6e-5f07-8279-6fffd751207a
+
+	measure 'Issue Closure Rate' = DIVIDE([Closed Issues], [Total Issues])
+		formatString: 0.0%
+		displayFolder: 1 Issues
+		lineageTag: 78962971-0d74-59c7-b39d-fa7738f50046
+
+	measure 'Assigned Issues' = CALCULATE(COUNTROWS(Issues), Issues[has_assignee] = TRUE())
+		formatString: #,0
+		displayFolder: 1 Issues
+		lineageTag: 7a3a194e-a847-5704-9029-c3f54511c76b
+
+	measure 'Unassigned Issues' = [Total Issues] - [Assigned Issues]
+		formatString: #,0
+		displayFolder: 1 Issues
+		lineageTag: edb572c5-005b-5741-9f78-fd89db7a756a
+
+	measure 'Assignment Rate' = DIVIDE([Assigned Issues], [Total Issues])
+		formatString: 0.0%
+		displayFolder: 1 Issues
+		lineageTag: 6da595b1-0d7c-5b70-b724-4ec69cd414ab
+
+	/// Counted on the CLOSED date (inactive relationship).
+	measure 'Issues Closed in Period' = CALCULATE(COUNTROWS(Issues), USERELATIONSHIP(Issues[ClosedDate], DimDate[Date]), Issues[is_open] = FALSE())
+		formatString: #,0
+		displayFolder: 1 Issues
+		lineageTag: e460063c-3860-55d5-955f-b97cacc4e10d
+
+	/// Calendar-day difference of dates; open issues excluded.
+	measure 'Avg Issue Resolution Days' = AVERAGE(Issues[ResolutionDays])
+		formatString: #,0.00
+		displayFolder: 1 Issues
+		lineageTag: 127b51d8-bf3d-5cd6-b1f6-59e5fe21ee37
+
+	measure 'Median Issue Resolution Days' = MEDIAN(Issues[ResolutionDays])
+		formatString: #,0.0
+		displayFolder: 1 Issues
+		lineageTag: 8c2d77d5-d78c-5344-a42e-858804040f64
+
+	measure 'P90 Issue Resolution Days' = PERCENTILE.INC(Issues[ResolutionDays], 0.9)
+		formatString: #,0.0
+		displayFolder: 1 Issues
+		lineageTag: e9b8b183-8720-5641-b87f-dd71c1630cf8
+
+	measure 'Same-Day Issue Closure Share' = DIVIDE(CALCULATE(COUNTROWS(Issues), Issues[is_open] = FALSE(), Issues[ResolutionDays] = 0), [Closed Issues])
+		formatString: 0.0%
+		displayFolder: 1 Issues
+		lineageTag: 613c0350-5131-51ea-b89c-96e48910ebc5
+
+	/// Blank unless real timestamps are loaded.
+	measure 'Avg Issue Resolution Hours' = IF([Has Hour Precision], AVERAGE(Issues[ResolutionHours]))
+		formatString: #,0.0
+		displayFolder: 1 Issues
+		lineageTag: edc37a9b-7209-5988-8504-a73a5fca6eb7
+
+	measure 'Median Issue Resolution Hours' = IF([Has Hour Precision], MEDIAN(Issues[ResolutionHours]))
+		formatString: #,0.0
+		displayFolder: 1 Issues
+		lineageTag: dcd90eb0-6d34-56ed-983e-226664e6d7db
+
+	measure 'Total PRs' = COUNTROWS(PullRequests)
+		formatString: #,0
+		displayFolder: 2 Pull requests
+		lineageTag: 02ed98e1-9064-5c77-a194-27a7793e0942
+
+	measure 'Open PRs' = CALCULATE(COUNTROWS(PullRequests), PullRequests[is_open] = TRUE())
+		formatString: #,0
+		displayFolder: 2 Pull requests
+		lineageTag: d01aab5c-1583-582d-a94f-f483365df6ed
+
+	measure 'Merged PRs' = CALCULATE(COUNTROWS(PullRequests), PullRequests[is_merged] = TRUE())
+		formatString: #,0
+		displayFolder: 2 Pull requests
+		lineageTag: 8f5872f4-6de9-5e71-a194-3505292e6060
+
+	measure 'Closed Without Merge' = CALCULATE(COUNTROWS(PullRequests), PullRequests[Outcome] = "Closed without merge")
+		formatString: #,0
+		displayFolder: 2 Pull requests
+		lineageTag: 6c441f50-99a1-50f1-8594-2939cf3a76a7
+
+	/// Decided PRs: merged plus closed without merge.
+	measure 'Closed PRs' = [Merged PRs] + [Closed Without Merge]
+		formatString: #,0
+		displayFolder: 2 Pull requests
+		lineageTag: 606cae8d-7cbd-5226-b16f-c9669ed8967d
+
+	/// Merged / decided PRs. Open PRs are NOT in the denominator (V1 divided by all PRs).
+	measure 'Merge Rate' = DIVIDE([Merged PRs], [Closed PRs])
+		formatString: 0.0%
+		displayFolder: 2 Pull requests
+		lineageTag: e52f8d1c-245e-56a6-8af4-f97b3e9aad52
+
+	measure 'Merge Failure Rate' = DIVIDE([Closed Without Merge], [Closed PRs])
+		formatString: 0.0%
+		displayFolder: 2 Pull requests
+		lineageTag: 019b9431-fc2e-53cc-b791-36a76d0af0ce
+
+	/// Counted on the MERGED date.
+	measure 'PRs Merged in Period' = CALCULATE(COUNTROWS(PullRequests), USERELATIONSHIP(PullRequests[MergedDate], DimDate[Date]), PullRequests[is_merged] = TRUE())
+		formatString: #,0
+		displayFolder: 2 Pull requests
+		lineageTag: 9b5184a2-1af6-5b16-b41d-b006cbb07bf1
+
+	measure 'PRs Closed Without Merge in Period' = CALCULATE(COUNTROWS(PullRequests), USERELATIONSHIP(PullRequests[ClosedDate], DimDate[Date]), PullRequests[Outcome] = "Closed without merge")
+		formatString: #,0
+		displayFolder: 2 Pull requests
+		lineageTag: c2a054d1-b30c-5078-ae66-f42a03b8d26f
+
+	/// Created to MERGED (V1 used created to closed, which included unmerged PRs).
+	measure 'Avg PR Days to Merge' = AVERAGE(PullRequests[DaysToMerge])
+		formatString: #,0.00
+		displayFolder: 2 Pull requests
+		lineageTag: d8c95aae-bfca-537c-be0e-438bb69747e3
+
+	measure 'Median PR Days to Merge' = MEDIAN(PullRequests[DaysToMerge])
+		formatString: #,0.0
+		displayFolder: 2 Pull requests
+		lineageTag: 2e9fcad5-7bec-55ab-8987-b0b1dc911194
+
+	measure 'P90 PR Days to Merge' = PERCENTILE.INC(PullRequests[DaysToMerge], 0.9)
+		formatString: #,0.0
+		displayFolder: 2 Pull requests
+		lineageTag: 43db8c67-6daf-5d9f-a7cb-ba730bbf4ebe
+
+	measure 'Same-Day Merge Share' = DIVIDE(CALCULATE(COUNTROWS(PullRequests), PullRequests[is_merged] = TRUE(), PullRequests[DaysToMerge] = 0), [Merged PRs])
+		formatString: 0.0%
+		displayFolder: 2 Pull requests
+		lineageTag: 9269929a-9df0-5c56-b56f-ffd2a3e90d60
+
+	/// Blank unless real timestamps are loaded.
+	measure 'Avg PR Hours to Merge' = IF([Has Hour Precision], AVERAGE(PullRequests[HoursToMerge]))
+		formatString: #,0.0
+		displayFolder: 2 Pull requests
+		lineageTag: 83db3c11-9577-501c-824b-e50d3ec6e3f5
+
+	measure 'Median PR Hours to Merge' = IF([Has Hour Precision], MEDIAN(PullRequests[HoursToMerge]))
+		formatString: #,0.0
+		displayFolder: 2 Pull requests
+		lineageTag: fb3c570b-d69e-5557-96e7-ec692ed4750a
+
+	/// Share of decided first-time PRs that were merged.
+	measure 'First PR Merge Rate' =
+			DIVIDE(
+			    CALCULATE(COUNTROWS(PullRequests), PullRequests[IsAuthorsFirstPR] = TRUE(), PullRequests[is_merged] = TRUE()),
+			    CALCULATE(COUNTROWS(PullRequests), PullRequests[IsAuthorsFirstPR] = TRUE(), PullRequests[is_open] = FALSE()))
+		formatString: 0.0%
+		displayFolder: 2 Pull requests
+		lineageTag: 53800021-864f-5029-a111-33d59d17a1d3
+
+	/// Distinct authors who opened an issue or PR in the selected period.
+	measure 'Active Contributors' = DISTINCTCOUNT(Activity[userid])
+		formatString: #,0
+		displayFolder: 3 Contributors
+		lineageTag: 8c3a799b-d232-5811-ab07-0ff20ed6b894
+
+	/// Active contributors whose first observed activity falls in the period.
+	measure 'New Contributors' = CALCULATE(DISTINCTCOUNT(Activity[userid]), Activity[IsFirstDay] = TRUE())
+		formatString: #,0
+		displayFolder: 3 Contributors
+		lineageTag: 732f4dca-5a59-55ca-ad01-9e8aa30c2111
+
+	measure 'Returning Contributors' = [Active Contributors] - [New Contributors]
+		formatString: #,0
+		displayFolder: 3 Contributors
+		lineageTag: 10cd8f8f-d289-5c6e-a649-e9b02c598569
+
+	measure 'New Contributor Share' = DIVIDE([New Contributors], [Active Contributors])
+		formatString: 0.0%
+		displayFolder: 3 Contributors
+		lineageTag: 6dbed1c0-f5a6-5dab-8af1-11007bc68fe7
+
+	/// Not date-filtered (V1 Total Contributors behaved the same way but was presented as period-aware).
+	measure 'All-Time Contributors' = DISTINCTCOUNT(Contributors[userid])
+		formatString: #,0
+		displayFolder: 3 Contributors
+		lineageTag: 4b2da089-e3f0-50d8-91e7-f44d894a2b5b
+
+	measure 'Contributors Observed to Date' = VAR d = MAX(DimDate[Date]) RETURN CALCULATE(DISTINCTCOUNT(Activity[userid]), REMOVEFILTERS(DimDate), Activity[ActivityDate] <= d)
+		formatString: #,0
+		displayFolder: 3 Contributors
+		lineageTag: 8f99d018-32a3-505a-b01d-8da0fc251cca
+
+	measure 'Repeat Contributors' = CALCULATE(DISTINCTCOUNT(Contributors[userid]), Contributors[ActiveDays] > 1)
+		formatString: #,0
+		displayFolder: 3 Contributors
+		lineageTag: 574df669-4b3d-56a6-bf7f-ffa87506b6cf
+
+	measure 'Repeat Contributor Share' = DIVIDE([Repeat Contributors], [All-Time Contributors])
+		formatString: 0.0%
+		displayFolder: 3 Contributors
+		lineageTag: 130e3053-1e6a-5c6d-bc9b-b0edfb88df15
+
+	/// Contributors whose first-observed date is at least 30 days before the as-of date.
+	measure 'Eligible 30d' = CALCULATE(DISTINCTCOUNT(Contributors[userid]), Contributors[Eligible30] = TRUE())
+		formatString: #,0
+		displayFolder: 3 Contributors
+		lineageTag: 280b6a66-876c-5b22-b79e-ce8f18ec6fd9
+
+	/// Eligible contributors with activity on a later date within 1-30 days of first observed.
+	measure 'Retained 30d' = CALCULATE(DISTINCTCOUNT(Contributors[userid]), Contributors[Eligible30] = TRUE(), Contributors[Retained30] = TRUE())
+		formatString: #,0
+		displayFolder: 3 Contributors
+		lineageTag: 292cecae-b38c-54ec-a711-7c55890637d5
+
+	measure '30-Day Retention Rate' = DIVIDE([Retained 30d], [Eligible 30d])
+		formatString: 0.0%
+		displayFolder: 3 Contributors
+		lineageTag: 8cb22f23-abda-5beb-ac20-1ce48754f71a
+
+	/// Excluded from the retention rate: window not yet complete.
+	measure 'Awaiting 30d Window' = [All-Time Contributors] - [Eligible 30d]
+		formatString: #,0
+		displayFolder: 3 Contributors
+		lineageTag: c9bdd356-b90f-5af4-b693-15a4e5c88d75
+
+	measure 'Cohort Size' = CALCULATE(SUM(CohortGrid[CohortSize]), CohortGrid[IsObserved] = TRUE())
+		formatString: #,0
+		displayFolder: 3 Contributors
+		lineageTag: c33ea1ab-2e6c-5ef8-9aba-7f68998a5272
+
+	measure 'Cohort Active' = CALCULATE(SUM(CohortGrid[ActiveContributors]), CohortGrid[IsObserved] = TRUE())
+		formatString: #,0
+		displayFolder: 3 Contributors
+		lineageTag: 8dd1f77f-da30-500c-a55c-38435040338e
+
+	/// Share of the cohort active in that calendar-week offset. Blank = week not fully observed.
+	measure 'Cohort Retention' = DIVIDE([Cohort Active], [Cohort Size])
+		formatString: 0.0%
+		displayFolder: 3 Contributors
+		lineageTag: bb54b536-1a8a-5e6f-9ce6-359229cb0d88
+
+	measure 'Contributors With Merged PR' = CALCULATE(DISTINCTCOUNT(Contributors[userid]), Contributors[PRsMerged] > 0)
+		formatString: #,0
+		displayFolder: 3 Contributors
+		lineageTag: 7735ec46-5a99-5e89-8a5e-f74a8b6a7e12
+
+	measure 'PR Authors' = CALCULATE(DISTINCTCOUNT(Contributors[userid]), Contributors[PRsOpened] > 0)
+		formatString: #,0
+		displayFolder: 3 Contributors
+		lineageTag: 486f9437-f602-5918-893d-dc5f53d5e3ad
+
+	/// First observed activity to first merged PR (calendar days).
+	measure 'Median Days to First Merge' = MEDIAN(Contributors[DaysFirstObservedToFirstMerge])
+		formatString: #,0.0
+		displayFolder: 3 Contributors
+		lineageTag: 56e7089d-4b37-586f-bd98-c374c4eb12f2
+
+	measure 'Avg Days to First Merge' = AVERAGE(Contributors[DaysFirstObservedToFirstMerge])
+		formatString: #,0.00
+		displayFolder: 3 Contributors
+		lineageTag: 684e9b59-ad19-50b9-98b4-52b03f32bd8f
+
+	measure 'Median Hours First PR to Merge' = IF([Has Hour Precision], MEDIAN(Contributors[FirstMergedPRHours]))
+		formatString: #,0.0
+		displayFolder: 3 Contributors
+		lineageTag: 8c15d76e-0586-5b72-8e63-0dc7ff39340c
+
+	measure 'Same-Day First Merge Share' = DIVIDE(CALCULATE(DISTINCTCOUNT(Contributors[userid]), Contributors[PRsMerged] > 0, Contributors[DaysFirstObservedToFirstMerge] = 0), [Contributors With Merged PR])
+		formatString: 0.0%
+		displayFolder: 3 Contributors
+		lineageTag: a1a388cf-76c3-5ec7-a0f5-9a50a99c40a8
+
+	/// Date-grain approximation: consecutive active dates no more than 3 calendar days apart. NOT an exact 72-hour rule.
+	measure 'Contributors With 3+ Day Sequence' = CALCULATE(DISTINCTCOUNT(Contributors[userid]), Contributors[LongestSeqActiveDays] >= 3)
+		formatString: #,0
+		displayFolder: 4 Activity sequences (approx.)
+		lineageTag: d044269c-9a9b-5c3e-87b0-a5f7ab1f12d6
+
+	/// Active days in each contributor's longest sequence.
+	measure 'Avg Longest Sequence Days' = AVERAGE(Contributors[LongestSeqActiveDays])
+		formatString: #,0.00
+		displayFolder: 4 Activity sequences (approx.)
+		lineageTag: 770a3de6-0055-5d80-8820-681ea5ef9340
+
+	measure 'Longest Sequence Span Days' = MAX(Contributors[LongestSeqSpanDays])
+		formatString: #,0
+		displayFolder: 4 Activity sequences (approx.)
+		lineageTag: d99893d9-2674-5e32-866b-367b21ab268e
+
+	/// All-time, not date- or contributor-filterable.
+	measure Commits = SUM(PunchCard[NumberOfCommits])
+		formatString: #,0
+		displayFolder: 4 Activity sequences (approx.)
+		lineageTag: 88ad3b3f-5b3b-5292-bd38-7f29d0ff66ca
+
+	measure 'Issues Created To Date' = VAR d = MAX(DimDate[Date]) RETURN CALCULATE(COUNTROWS(Issues), REMOVEFILTERS(DimDate), Issues[CreatedDate] <= d)
+		formatString: #,0
+		displayFolder: 5 Backlog & aging
+		lineageTag: 2c464d98-52b2-5fbc-94ab-9355c9e34c90
+
+	measure 'Issues Closed To Date' = VAR d = MAX(DimDate[Date]) RETURN CALCULATE(COUNTROWS(FILTER(Issues, NOT ISBLANK(Issues[ClosedDate]) && Issues[ClosedDate] <= d)), REMOVEFILTERS(DimDate))
+		formatString: #,0
+		displayFolder: 5 Backlog & aging
+		lineageTag: 2f20d70c-51c0-5852-a1c7-bc76d42fabec
+
+	/// Open on the last day of the period (reopen history is not in the data).
+	measure 'Open Issues at Period End' = [Issues Created To Date] - [Issues Closed To Date]
+		formatString: #,0
+		displayFolder: 5 Backlog & aging
+		lineageTag: c59af196-cdb9-5b36-8f4c-7952faa53c0f
+
+	measure 'PRs Created To Date' = VAR d = MAX(DimDate[Date]) RETURN CALCULATE(COUNTROWS(PullRequests), REMOVEFILTERS(DimDate), PullRequests[CreatedDate] <= d)
+		formatString: #,0
+		displayFolder: 5 Backlog & aging
+		lineageTag: 37b34b5e-6673-587b-a9b8-1299654668ab
+
+	measure 'PRs Closed To Date' = VAR d = MAX(DimDate[Date]) RETURN CALCULATE(COUNTROWS(FILTER(PullRequests, NOT ISBLANK(PullRequests[ClosedDate]) && PullRequests[ClosedDate] <= d)), REMOVEFILTERS(DimDate))
+		formatString: #,0
+		displayFolder: 5 Backlog & aging
+		lineageTag: 955d264a-9f90-5d01-b1ad-a63020d8f893
+
+	measure 'Open PRs at Period End' = [PRs Created To Date] - [PRs Closed To Date]
+		formatString: #,0
+		displayFolder: 5 Backlog & aging
+		lineageTag: 9203a5fc-c13c-5e28-ac8a-743e2598e8d8
+
+	/// Issues plus PRs created in the period.
+	measure 'Work Items Opened' = [Total Issues] + [Total PRs]
+		formatString: #,0
+		displayFolder: 5 Backlog & aging
+		lineageTag: add63161-d94d-524f-ad77-a252207f5817
+
+	/// Issues closed plus PRs merged or closed, on the date of the event.
+	measure 'Work Items Closed' = [Issues Closed in Period] + [PRs Merged in Period] + [PRs Closed Without Merge in Period]
+		formatString: #,0
+		displayFolder: 5 Backlog & aging
+		lineageTag: 0cc90482-c145-5b71-8ef0-674cb40d4319
+
+	measure 'Open Work at Period End' = [Open Issues at Period End] + [Open PRs at Period End]
+		formatString: #,0
+		displayFolder: 5 Backlog & aging
+		lineageTag: c969d2b5-8ae2-501c-a860-431b30ef35ba
+
+	/// Age at the as-of date, open issues only.
+	measure 'Avg Open Issue Age Days' = AVERAGE(Issues[AgeDaysAtAsOf])
+		formatString: #,0.0
+		displayFolder: 5 Backlog & aging
+		lineageTag: 7cb8ff36-8c57-5211-9f80-9d45d5be4d48
+
+	measure 'Oldest Open Issue Age Days' = MAX(Issues[AgeDaysAtAsOf])
+		formatString: #,0
+		displayFolder: 5 Backlog & aging
+		lineageTag: a9429a54-705e-5265-a867-26c187db89c6
+
+	measure 'Open Issues Older Than 30 Days' = CALCULATE(COUNTROWS(Issues), Issues[is_open] = TRUE(), Issues[AgeDaysAtAsOf] > 30)
+		formatString: #,0
+		displayFolder: 5 Backlog & aging
+		lineageTag: a3c7d8c8-6e90-5cda-b1f6-add0cbded3bf
+
+	measure 'Open PRs Older Than 30 Days' = CALCULATE(COUNTROWS(PullRequests), PullRequests[is_open] = TRUE(), PullRequests[AgeDaysAtAsOf] > 30)
+		formatString: #,0
+		displayFolder: 5 Backlog & aging
+		lineageTag: 3581ad7b-61da-58e9-9628-0c1c0065f22f
+
+	measure 'Takeaway Overview' =
+			FORMAT([Active Contributors], "#,0") & " contributors opened " & FORMAT([Total Issues] + [Total PRs], "#,0") & " issues and pull requests; "
+			    & FORMAT([New Contributor Share], "0%") & " were first observed in this dataset during the selected period."
+		displayFolder: 6 Narrative
+		lineageTag: 00744577-e0dc-5c92-8845-f7b909b285db
+
+	measure 'Takeaway Contributors' =
+			IF([Eligible 30d] = 0, "No contributor has a complete 30-day window yet.",
+			    FORMAT([30-Day Retention Rate], "0%") & " of contributors with a complete 30-day window came back within 30 days (" & [Retained 30d] & " of " & [Eligible 30d] & "); "
+			    & [Awaiting 30d Window] & " are still inside their window and are not counted.")
+		displayFolder: 6 Narrative
+		lineageTag: 1f646e5d-23dc-5dd3-ab8f-4afcfcf51139
+
+	measure 'Takeaway Pull Requests' =
+			FORMAT([Merge Rate], "0%") & " of decided pull requests were merged. Median time to merge: " & IF(ISBLANK([Median PR Days to Merge]), "n/a", FORMAT([Median PR Days to Merge], "0.0") & " day(s)")
+			    & IF([Has Hour Precision], "", " (date precision)") & "; " & FORMAT([Same-Day Merge Share], "0%") & " of merged PRs were merged the day they were opened."
+		displayFolder: 6 Narrative
+		lineageTag: 0b8314b5-8b28-5f5e-be6b-dad67589372b
+
+	measure 'Takeaway Backlog' =
+			FORMAT([Open Issues], "#,0") & " issues and " & FORMAT([Open PRs], "#,0") & " pull requests are open; the oldest open issue is "
+			    & FORMAT([Oldest Open Issue Age Days], "0") & " days old and " & FORMAT([Open Issues Older Than 30 Days], "#,0") & " open issues are older than 30 days."
+		displayFolder: 6 Narrative
+		lineageTag: b42743db-0cb9-53af-aa07-5aa45169fd2c
+
+	measure 'Takeaway Issues' =
+			FORMAT([Issue Closure Rate], "0%") & " of issues are closed (" & FORMAT([Closed Issues], "#,0") & " of " & FORMAT([Total Issues], "#,0") & "). Median time to close: "
+			    & IF(ISBLANK([Median Issue Resolution Days]), "n/a", FORMAT([Median Issue Resolution Days], "0.0") & " day(s)") & IF([Has Hour Precision], "", " (date precision)")
+			    & "; " & FORMAT([Assignment Rate], "0%") & " of issues have an assignee."
+		displayFolder: 6 Narrative
+		lineageTag: d96707d2-83b2-52c2-a950-2825f7b74a03
+
+	measure 'Takeaway Sequences' = FORMAT([Contributors With 3+ Day Sequence], "#,0") & " contributors have a run of 3 or more active days (gaps up to 3 calendar days). This is a date-grain approximation, not an exact 72-hour streak."
+		displayFolder: 6 Narrative
+		lineageTag: 32812279-0303-547d-b936-af6ab52212a7
+
+	column Placeholder
+		dataType: string
+		isHidden
+		lineageTag: 69009ebf-a1b2-5e20-9837-d2ed5e9e2fa7
+		summarizeBy: none
+		sourceColumn: Placeholder
+
+	partition _Measures = m
+		mode: import
+		source = #table(type table [Placeholder = text], {})
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

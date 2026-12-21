@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "d4b7b54c1e7f504c8e4f",
+  "position": {
+    "x": 250,
+    "y": 258,
+    "z": 9000,
+    "height": 60,
+    "width": 1000,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Contributors grouped by the Monday-based week of first observed activity. A calendar week counts as observed only when it has fully elapsed at the as-of date.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#2B3340"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

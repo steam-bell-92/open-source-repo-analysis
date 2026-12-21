@@ -1,0 +1,39 @@
+relationship ee7eee4e-b4e0-53fc-b1cf-a485c15e0da3
+	fromColumn: Issues.CreatedDate
+	toColumn: DimDate.Date
+
+relationship ac8fdb8d-d228-56a3-8bdb-56c2bfe8c95a
+	isActive: false
+	fromColumn: Issues.ClosedDate
+	toColumn: DimDate.Date
+
+relationship e2218814-22b2-5581-944b-5ebf5a5a3da3
+	fromColumn: PullRequests.CreatedDate
+	toColumn: DimDate.Date
+
+relationship e1f5927b-1a25-5956-a21e-71f99756e43b
+	isActive: false
+	fromColumn: PullRequests.MergedDate
+	toColumn: DimDate.Date
+
+relationship 791deebd-d605-5c5b-8803-486e029d4cc5
+	isActive: false
+	fromColumn: PullRequests.ClosedDate
+	toColumn: DimDate.Date
+
+relationship 212d248f-7292-55e3-956c-48974ca9517d
+	fromColumn: Activity.ActivityDate
+	toColumn: DimDate.Date
+
+relationship ee13f093-d357-5dc2-8461-286783c57f5f
+	fromColumn: Issues.userid
+	toColumn: Contributors.userid
+
+relationship 4608c8f3-d1d2-5d9d-be4f-c3439c12e598
+	fromColumn: PullRequests.userid
+	toColumn: Contributors.userid
+
+relationship e01e7d58-cf16-5436-accb-6b70a783282d
+	fromColumn: Activity.userid
+	toColumn: Contributors.userid
+

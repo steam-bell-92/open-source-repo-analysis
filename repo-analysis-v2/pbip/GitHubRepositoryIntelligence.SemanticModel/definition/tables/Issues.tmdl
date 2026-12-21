@@ -1,0 +1,175 @@
+table Issues
+	lineageTag: ca68e4c1-3040-5205-83bb-0a75dd3eb2f5
+
+	column number
+		dataType: int64
+		formatString: 0
+		lineageTag: 0c2c3172-b0e6-5cf7-a6c5-7967e49158c8
+		summarizeBy: none
+		sourceColumn: number
+
+	column title
+		dataType: string
+		lineageTag: c8cdea9e-2a48-53d7-be3c-29baa4792bc2
+		summarizeBy: none
+		sourceColumn: title
+
+	column user
+		dataType: string
+		lineageTag: 5fb21b76-83c4-5048-9858-2c281b06f4c0
+		summarizeBy: none
+		sourceColumn: user
+
+	column userid
+		dataType: string
+		lineageTag: 1bbff0fa-79a9-50f0-923e-5d181a50d21a
+		summarizeBy: none
+		sourceColumn: userid
+
+	column user_type
+		dataType: string
+		lineageTag: 4d073896-a25f-5f70-b5fb-a4e343783279
+		summarizeBy: none
+		sourceColumn: user_type
+
+	column state
+		dataType: string
+		lineageTag: f6a50641-0e29-5bce-bf20-c389b045d997
+		summarizeBy: none
+		sourceColumn: state
+
+	column state_reason
+		dataType: string
+		lineageTag: c01e755f-3423-5e42-845d-e78168ec14e0
+		summarizeBy: none
+		sourceColumn: state_reason
+
+	column is_open
+		dataType: boolean
+		lineageTag: fde5d9c8-c6b7-592f-ba25-9a7fa10923d9
+		summarizeBy: none
+		sourceColumn: is_open
+
+	column has_assignee
+		dataType: boolean
+		lineageTag: 2a8accf2-821f-5c0d-8425-58070455681e
+		summarizeBy: none
+		sourceColumn: has_assignee
+
+	column comments
+		dataType: int64
+		formatString: 0
+		lineageTag: eaa7ebac-12ac-5d25-bca2-749abd36b673
+		summarizeBy: none
+		sourceColumn: comments
+
+	column labels
+		dataType: string
+		lineageTag: 1525b11e-2f78-59be-bd7b-d9dd9da1dd6b
+		summarizeBy: none
+		sourceColumn: labels
+
+	column created_at
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn:ss
+		lineageTag: 12c26348-e83e-52e4-9249-f75c68ae3c00
+		summarizeBy: none
+		sourceColumn: created_at
+
+	column updated_at
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn:ss
+		lineageTag: 9146b167-7f4a-5e7d-a901-229ff0b833f5
+		summarizeBy: none
+		sourceColumn: updated_at
+
+	column closed_at
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn:ss
+		lineageTag: bc5cb445-1e23-53c2-9380-55f4328413e2
+		summarizeBy: none
+		sourceColumn: closed_at
+
+	column CreatedDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 27037c3d-30c1-58ac-83e4-8dbf3754e8c3
+		summarizeBy: none
+		sourceColumn: CreatedDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column UpdatedDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 562b7c6c-1f73-5f6c-b959-0478b1bd14a8
+		summarizeBy: none
+		sourceColumn: UpdatedDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ClosedDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 8a9b8877-c30d-5a7d-b950-ad93957a2d78
+		summarizeBy: none
+		sourceColumn: ClosedDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column TimestampPrecision
+		dataType: string
+		lineageTag: 6d697caa-4b40-5ba3-aad9-5ef3175bef80
+		summarizeBy: none
+		sourceColumn: TimestampPrecision
+
+	column ResolutionDays
+		dataType: int64
+		formatString: 0
+		lineageTag: 5df0f8c0-6da3-5a29-ad9d-8b249a6f1d6a
+		summarizeBy: none
+		sourceColumn: ResolutionDays
+
+	column ResolutionHours
+		dataType: double
+		formatString: 0.00
+		lineageTag: 3ac7c6d8-48dd-5a1d-aadb-330317a0ea5e
+		summarizeBy: none
+		sourceColumn: ResolutionHours
+
+	column AgeDaysAtAsOf
+		dataType: int64
+		formatString: 0
+		lineageTag: 1138f063-395a-5ef6-96c4-15b8bee5cb9e
+		summarizeBy: none
+		sourceColumn: AgeDaysAtAsOf
+
+	column AgeBucket
+		dataType: string
+		lineageTag: 15673d25-d073-55cc-8924-b24cd16c4392
+		summarizeBy: none
+		sourceColumn: AgeBucket
+		sortByColumn: AgeBucketSort
+
+	column AgeBucketSort
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: cf46e99a-902b-5b1a-a7a5-1bb7740508f5
+		summarizeBy: none
+		sourceColumn: AgeBucketSort
+
+	partition Issues = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(Text.TrimEnd(DataFolder, "\") & "\issues.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"number", Int64.Type}, {"title", type text}, {"user", type text}, {"userid", type text}, {"user_type", type text}, {"state", type text}, {"state_reason", type text}, {"is_open", type logical}, {"has_assignee", type logical}, {"comments", Int64.Type}, {"labels", type text}, {"created_at", type datetime}, {"updated_at", type datetime}, {"closed_at", type datetime}, {"CreatedDate", type date}, {"UpdatedDate", type date}, {"ClosedDate", type date}, {"TimestampPrecision", type text}, {"ResolutionDays", Int64.Type}, {"ResolutionHours", type number}, {"AgeDaysAtAsOf", Int64.Type}, {"AgeBucket", type text}, {"AgeBucketSort", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+
+	annotation PBI_NavigationStepName = Navigation
+

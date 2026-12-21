@@ -1,0 +1,37 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.16.0/schema.json",
+  "name": "9d83e085975958b3861e",
+  "position": {
+    "x": 250,
+    "y": 398,
+    "z": 13000,
+    "height": 60,
+    "width": 1000,
+    "tabOrder": 13000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Merged PRs divided by decided PRs (merged plus closed without merge). V1 divided by all PRs including open ones.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#2B3340"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

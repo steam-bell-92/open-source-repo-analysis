@@ -1,0 +1,103 @@
+table Activity
+	lineageTag: 5ba2fd0a-cf03-5736-97e4-49cafda27876
+
+	column userid
+		dataType: string
+		lineageTag: 8010d027-15ed-55a4-b86b-a4eb1d84346a
+		summarizeBy: none
+		sourceColumn: userid
+
+	column user
+		dataType: string
+		lineageTag: 97e1ab24-9bfe-5d95-bab0-76cb0852974d
+		summarizeBy: none
+		sourceColumn: user
+
+	column ActivityAt
+		dataType: dateTime
+		formatString: yyyy-mm-dd hh:nn:ss
+		lineageTag: 0134a871-a570-556d-8487-b96c22a5c8fe
+		summarizeBy: none
+		sourceColumn: ActivityAt
+
+	column ActivityDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 49487778-aebb-50df-8756-4290b4701cda
+		summarizeBy: none
+		sourceColumn: ActivityDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ActivityType
+		dataType: string
+		lineageTag: a19b27d3-829f-5573-9278-0a39bda7e349
+		summarizeBy: none
+		sourceColumn: ActivityType
+
+	column Number
+		dataType: int64
+		formatString: 0
+		lineageTag: 6ddc26c1-bc72-520a-b625-317642a8804f
+		summarizeBy: none
+		sourceColumn: Number
+
+	column FirstObservedDate
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: db000aa0-0229-5bc4-b341-0b72b9f298f8
+		summarizeBy: none
+		sourceColumn: FirstObservedDate
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column CohortWeek
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 6c409251-b0c7-51de-b337-bbbb75b30497
+		summarizeBy: none
+		sourceColumn: CohortWeek
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ActivityWeek
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 815789e7-8c81-52e3-bd18-d0157c9ee63f
+		summarizeBy: none
+		sourceColumn: ActivityWeek
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column WeeksSinceCohort
+		dataType: int64
+		formatString: 0
+		lineageTag: 914db448-7f57-5028-974a-9c71306b676f
+		summarizeBy: none
+		sourceColumn: WeeksSinceCohort
+
+	column DaysSinceFirst
+		dataType: int64
+		formatString: 0
+		lineageTag: 1ccb60f2-82b4-52f8-93eb-6e0e1a21fa21
+		summarizeBy: none
+		sourceColumn: DaysSinceFirst
+
+	column IsFirstDay
+		dataType: boolean
+		lineageTag: 711a1e91-9562-53d2-97bb-d8d838153652
+		summarizeBy: none
+		sourceColumn: IsFirstDay
+
+	partition Activity = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(Text.TrimEnd(DataFolder, "\") & "\activity.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Typed = Table.TransformColumnTypes(Promoted, {{"userid", type text}, {"user", type text}, {"ActivityAt", type datetime}, {"ActivityDate", type date}, {"ActivityType", type text}, {"Number", Int64.Type}, {"FirstObservedDate", type date}, {"CohortWeek", type date}, {"ActivityWeek", type date}, {"WeeksSinceCohort", Int64.Type}, {"DaysSinceFirst", Int64.Type}, {"IsFirstDay", type logical}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+
